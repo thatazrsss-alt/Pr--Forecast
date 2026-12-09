@@ -1,0 +1,76 @@
+{
+  "fui": {
+    "clients": 1409,
+    "duplicateFull": 0
+  },
+  "cubo": {
+    "rows": 45210,
+    "clients": 532,
+    "matchedClients": 244,
+    "exactNames": 223,
+    "detailHL": 6931506.782940274,
+    "reportedTotal": 7993724.141982395,
+    "delta": 1062217.359042121,
+    "missingSkuRows": 61,
+    "missingSkuHL": 5058.027520000002,
+    "historical": {
+      "keys": 10060,
+      "mappedKeys": 2961,
+      "rows": 45149,
+      "mappedRows": 7580,
+      "hl": 6926448.755420033,
+      "mappedHL": 1068046.658819998
+    },
+    "dec": {
+      "rows": 1519,
+      "clients": 143,
+      "matchedClients": 63,
+      "missingSkuRows": 2,
+      "missingSkuHL": 135.40384,
+      "keys": 1280,
+      "mappedKeys": 471,
+      "mappedRows": 525,
+      "hl": 201723.47843000072,
+      "mappedHL": 45534.79483999992
+    }
+  },
+  "pending": {
+    "rows": 19201,
+    "clients": 659,
+    "matchedClients": 225,
+    "exactNames": 225,
+    "rawHL": 863934.4459539835,
+    "reportedTotal": 863934.445954,
+    "repairedRows": 742,
+    "repairedHL": 12266.800000000003,
+    "unresolvedRows": 23,
+    "unresolvedHL": 611.5759999999999,
+    "duplicateN": 42,
+    "keys": 15657,
+    "mappedKeys": 4924,
+    "mappedRows": 6552,
+    "hl": 863322.8699539782,
+    "mappedHL": 232716.6633299992
+  },
+  "join": {
+    "union": 16570,
+    "common": 367,
+    "onlyP": 15290,
+    "onlyF": 913,
+    "fuiMappedKeys": 5301,
+    "triple": 94,
+    "commonFHL": 132108.14631000013,
+    "commonPHL": 280493.50721999985,
+    "tripleFHL": 26297.857050000006,
+    "triplePHL": 53359.10764999998,
+    "onlyPHL": 582829.3627339985,
+    "onlyFHL": 69615.33211999992
+  },
+  "notes": [
+    "Cubo: datas 02/01 a 08/12/2026; linha Total excluida. Divergencia de total permanece aberta.",
+    "Buffer: todos os status incluidos; 42 repeticoes exatas preservadas para homologacao; total reconciliado.",
+    "FUI: chave pelo codigo completo coluna D, nao por nome ou truncamento. Ausentes preservados.",
+    "SKU convertido em data recuperado apenas quando serial Excel e descricao coincidem no Cubo.",
+    "Faturado e pendente agregados separadamente antes da juncao; campo ausente permanece vazio. Nao significa entregas ou fill rate."
+  ]
+}
