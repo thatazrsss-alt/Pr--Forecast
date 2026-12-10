@@ -362,5 +362,23 @@
       "rede": null
     }
   ],
-  "errors": []
+  "errors": [],
+  "excelValidation": {
+    "syntaxScripts": 16,
+    "formulaGenerationTests": 4,
+    "formulaLengths": [
+      1952,
+      2696,
+      1953,
+      2697
+    ],
+    "check": "Validador de parênteses e aspas do gerador; não equivale a recálculo nativo.",
+    "limitation": "Matriz exportada é retrato da execução HTML. Proposta editável recalcula demanda, oferta, carteira e histórico parcial; projeção consolidada da rede deve ser conferida no HTML. Reabertura de HTML com dez arquivos no navegador e Excel nativo não executadas."
+  },
+  "assumptions": {
+    "historyAlert": ">50% acima do histórico positivo, alerta de alinhamento, não impedimento absoluto",
+    "unlinked": "Todo o pendente do SKU sem vínculo comercial entra como sensibilidade conservadora de disputa, não como reserva nem atribuição de comercial.",
+    "buffer": "Bruto, sem exclusão arbitrária; confirmação de escopo permanece desmarcada.",
+    "offer": "Soma de elegibilidades; origens compartilhadas não representam estoque físico exclusivo."
+  }
 }
