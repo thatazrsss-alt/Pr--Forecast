@@ -1,33 +1,10 @@
 {
+  "htmlBlob": "5319e53f6e332dc741bd3e0a8ee000f7fa91dddf",
   "actualMatrixRows": 5343,
-  "simulations": 26725,
-  "formulaVsMotorMismatch": 1,
+  "simulations": 26728,
+  "formulaVsMotorMismatch": 0,
   "exportedStatusMismatch": 0,
-  "examples": [
-    {
-      "sku": "projeção consolidada da rede",
-      "v": {
-        "d": 1000,
-        "r": 100,
-        "b": 100,
-        "p": 100,
-        "offer": 500,
-        "stock": 400,
-        "valid": true,
-        "confirmed": true,
-        "comPending": 100,
-        "unlinkedPending": 0,
-        "client": true,
-        "redeProject": 600,
-        "redeAvg": 100,
-        "clientAvg": 100,
-        "project": 100
-      },
-      "a": "Subir somente após alinhamento",
-      "b": "Atendimento provável com estoque",
-      "obs": "Confirmar reserva e retirada de estoque | Limite bruto: 500.0 HL | Cenário após carteira: 400.0 HL | Conferir projeção consolidada da rede no HTML"
-    }
-  ],
+  "examples": [],
   "unitCases": [
     {
       "name": "sem histórico",
@@ -84,29 +61,48 @@
       "match": true
     },
     {
-      "name": "projeção consolidada da rede",
+      "name": "projeção consolidada média rede",
       "motor": "Subir somente após alinhamento",
+      "excel": "Subir somente após alinhamento",
+      "match": true
+    },
+    {
+      "name": "projeção consolidada M-1 rede",
+      "motor": "Subir somente após alinhamento",
+      "excel": "Subir somente após alinhamento",
+      "match": true
+    },
+    {
+      "name": "rede M0 ou pendente ausente",
+      "motor": "Atendimento provável com estoque",
       "excel": "Atendimento provável com estoque",
-      "match": false
+      "match": true
+    },
+    {
+      "name": "promoção sem oferta calculada",
+      "motor": "Validar antes de subir",
+      "excel": "Validar antes de subir",
+      "match": true
     }
   ],
   "formulaLengths": [
     [
-      2056,
-      3027
+      2222,
+      3256
     ],
     [
-      2062,
-      3045
+      2228,
+      3274
     ],
     [
-      2057,
-      3028
+      2223,
+      3257
     ],
     [
-      2063,
-      3046
+      2229,
+      3275
     ]
   ],
-  "scope": "Avaliação independente das fórmulas geradas, sem Microsoft Excel. Matriz real usada como entrada, flags promocionais reconstruídas a partir dos comentários/limites exportados. Projeção consolidada da rede exige HTML."
+  "scope": "Avaliação independente das expressões geradas, sem Microsoft Excel. Matriz real usada como entrada; flags promocionais reconstruídas de comentários/limites. Projeção de rede testada com entradas unitárias e novas referências AM/AP/AT.",
+  "previousMismatchCorrected": true
 }
