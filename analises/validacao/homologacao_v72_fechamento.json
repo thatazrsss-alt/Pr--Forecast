@@ -1,0 +1,62 @@
+{
+  "version": "v72",
+  "htmlBlob": "c0525cf4f67cdb2c6051f6d90c638f81a363b88b",
+  "htmlCommit": "c2a59545ecadd86c0a8fd9fa9e05ccdfc9803761",
+  "status": "candidata à homologação final de interface",
+  "source": "V70 real exports; V72 function-level regression; V72 not a full raw-source rerun",
+  "reconciliation": {
+    "sku": 411,
+    "commercials": 13,
+    "pairs": 5343,
+    "duplicatePairs": 0,
+    "macroConflicts": 0,
+    "offerComponentConflicts": 0,
+    "negativeActual": 0,
+    "validatedPairs": 4510,
+    "zeroOfferPairs": 3471,
+    "unvalidatedPairs": 833,
+    "offerHL": 3258277.8793021734,
+    "stockHL": 2908605.8319021673,
+    "wsnpHL": 349672.0474000002,
+    "demandHL": 863971.1200000005,
+    "realizedHL": 156428.29999999987,
+    "pendingHL": 855644.1388940006,
+    "positiveHeadroomHL": 203133.04253600008,
+    "positiveHeadroomSku": 122,
+    "negativeHeadroomSku": 82,
+    "meshMissing": [
+      "402",
+      "675"
+    ]
+  },
+  "regressions": {
+    "scriptSyntax": 15,
+    "contradictoryRecommendationsBefore": 388,
+    "affectedSku": 66,
+    "contradictoryRecommendationsAfterFunctionTest": 0,
+    "correctedCasesCsv": "analises/validacao/forecast_v72_auditoria_criticas_2026-12.csv",
+    "scope": "Real exported rows reconstructed as minimal fixtures for actual comment66; not full motor recalculation",
+    "excel": {
+      "sheets": 4,
+      "generatedFormulaCount": 66,
+      "maxFormulaLength": 2364,
+      "aggregateFixture": "pass: equal macro unique, conflicting macro blank, zero distinct from null, sum eligible offer, historical client/network unique and commercial sum",
+      "nativeRecalculation": false
+    },
+    "persistence": {
+      "syntheticFiles": 10,
+      "byteIdentical": true,
+      "rejectMissing": true,
+      "rejectDuplicate": true,
+      "rejectUnknown": true,
+      "scope": "actual sourceSnapshot65 and hydrateSources65 with synthetic byte payloads and stubbed classifiers/DOM"
+    }
+  },
+  "limitations": [
+    "Full browser session with ten real files and native Excel opening/recalculation not executed; container cannot resolve GitHub host.",
+    "Historical Cubo totalizer differs from sum of detail qtd_hl; detail remains source of truth for forecast, cause unconfirmed.",
+    "Offer is sum of commercial eligibility, not physical reservation; 402 and 675 have no validated Mesh.",
+    "V70 CSVs remain original baseline; V72 audit CSV contains only corrected directional cases, not a fresh full output.",
+    "Raw buffer scope not confirmed; direction explicitly preliminary."
+  ]
+}
