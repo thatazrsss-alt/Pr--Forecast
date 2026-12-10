@@ -1,0 +1,566 @@
+{
+  "version": "v60",
+  "scope": "Execução do motor HTML em V8 com leitura independente de XLSX/CSV; interface DOM simulada, sem renderização",
+  "receipts": [
+    {
+      "name": "CAD Outubro 26.xlsx",
+      "sha": "8550afa132c5827e4b72056a753a8a5c6658816e",
+      "key": "cad",
+      "found": [
+        [
+          "cad",
+          "CAD",
+          1,
+          null
+        ]
+      ]
+    },
+    {
+      "name": "Dinamica O9 total.1.1.xlsx",
+      "sha": "814f1aebfb980b187d4970a760c23763aa67fb39",
+      "key": "o9",
+      "found": [
+        [
+          "o9_total",
+          "Demanda total",
+          5,
+          "2026-12"
+        ],
+        [
+          "o9_realizado",
+          "Demanda realizada",
+          5,
+          "2026-12"
+        ]
+      ]
+    },
+    {
+      "name": "Halking.xlsx",
+      "sha": "6a3b52af62beb9c80082529e149575762e6d5dfb",
+      "key": "estoque",
+      "found": [
+        [
+          "estoque",
+          "Export",
+          1,
+          null
+        ]
+      ]
+    },
+    {
+      "name": "Alocação WSNP.zip.xlsx",
+      "sha": "ba07ccceb342943a72931149f2958f2a417432cd",
+      "key": "malha",
+      "found": [
+        [
+          "malha",
+          "Alocação WSNP",
+          1,
+          null
+        ]
+      ]
+    },
+    {
+      "name": "Produção 07.12.xlsx",
+      "sha": "d07ef2a6b2260a9b2a9b114f4ec39334e44dd4b2",
+      "key": "producao",
+      "found": [
+        [
+          "producao",
+          "Planilha1",
+          1,
+          null
+        ]
+      ]
+    },
+    {
+      "name": "APOIO - Calendário.xlsx",
+      "sha": "2a738a722ef89b29103d74c9997f1de084638f9e",
+      "key": "promocoes",
+      "found": [
+        [
+          "promocoes",
+          "Cerveja",
+          4,
+          null
+        ]
+      ]
+    },
+    {
+      "name": "2026.12.9_08.49 ExportReportMeshPlanning.csv",
+      "sha": "e12720dd7f7fddb39b1916daa6b28815e8183088",
+      "key": "weekly",
+      "entries": 7095,
+      "errors": 1,
+      "duplicates": 0
+    },
+    {
+      "name": "FUI AS.xlsx",
+      "sha": "11f0ec09687726901f51ea023ca6002cf4543e08",
+      "key": "fui",
+      "diag": {
+        "rows": 1409,
+        "conflicts": 0,
+        "header": 1,
+        "columns": {
+          "short": "EG sem Digito",
+          "name": "Nome Fantasia",
+          "com": "Cód. Operação",
+          "comName": "CDD",
+          "rede": "Nome_Rede_Acomp",
+          "bandeira": "Bandeira Rede",
+          "status": "Status EG",
+          "central": "Central de Entrega",
+          "region": "Região",
+          "gn": "Nome_Completo_GN",
+          "gnShort": "Nome_GN",
+          "eg": "Cod Loja"
+        }
+      }
+    },
+    {
+      "name": "Cubo Hl.xlsx",
+      "sha": "adc7a5bd2952b6e18ad9677e918056ab47aed6b4",
+      "key": "cubo",
+      "diag": {
+        "valid": 45149,
+        "invalid": 62,
+        "invalidHL": 5058.027520000002,
+        "duplicates": 0,
+        "source": "Cubo Hl.xlsx",
+        "sheet": "Export",
+        "header": 1,
+        "columns": {
+          "eg": "cod_eg_do_cliente",
+          "sku": "cod_eg",
+          "date": "data",
+          "hl": "qtd_hl",
+          "name": "nome_fantasia_cliente",
+          "product": "desc_produto_completa",
+          "rede": "cod_rede_pdv"
+        }
+      }
+    },
+    {
+      "name": "Volume_Pendente_09-12-2026.csv",
+      "sha": "1ce2622d02d64171f1886c4ff1629730bf78a9a7",
+      "key": "buffer",
+      "diag": {
+        "valid": 19223,
+        "invalid": 2,
+        "invalidHL": 863934.445954,
+        "duplicates": 42,
+        "source": "Volume_Pendente_09-12-2026.csv",
+        "sheet": "CSV",
+        "header": 1,
+        "columns": {
+          "eg": "CÓD LOJA",
+          "sku": "COD_PROD",
+          "hl": "VOL HL",
+          "name": "LOJA",
+          "product": "NOME_PROD",
+          "rede": "REDE_ACOMP",
+          "capture": "DATA CAPTURA",
+          "expiry": "DATA VALIDADE",
+          "kam": "NOME_KAM",
+          "order": "Nº PEDIDO",
+          "validity": "VALIDADE OK",
+          "pendingStatus": "PENDENTE / ERRO"
+        }
+      }
+    }
+  ],
+  "counts": {
+    "destinos_nao_mapeados": 0,
+    "cad": 9347,
+    "estoque": 11378,
+    "o9_total": 273,
+    "o9_realizado": 285,
+    "demanda_semanal": 0,
+    "wsnpAlloc": 4013,
+    "malha": 1368,
+    "producao": 2906,
+    "promocoes": 200,
+    "cobertura": 0,
+    "wsnpMesh46": 4013,
+    "weeklyMesh42": 1368,
+    "malhaRetirada46": 1368
+  },
+  "meshAudit": {
+    "file": "2026.12.9_08.49 ExportReportMeshPlanning.csv",
+    "namespace": "S4",
+    "version": 49,
+    "read": 7095,
+    "unmapped": [
+      "101",
+      "117",
+      "133",
+      "158",
+      "187",
+      "211",
+      "213",
+      "293",
+      "31",
+      "32",
+      "323",
+      "33",
+      "331",
+      "349",
+      "369",
+      "37",
+      "40",
+      "406",
+      "408",
+      "416",
+      "425",
+      "44",
+      "57",
+      "573",
+      "59",
+      "600",
+      "639",
+      "660",
+      "664",
+      "672",
+      "674",
+      "694",
+      "730",
+      "740",
+      "833",
+      "841",
+      "852",
+      "860",
+      "870",
+      "872",
+      "875",
+      "907",
+      "925",
+      "927",
+      "929",
+      "94",
+      "96",
+      "988"
+    ],
+    "outside": 0,
+    "accepted": 1844,
+    "keys": 1368,
+    "excluded": 5251,
+    "sem_depara": 0,
+    "ambiguos": 0,
+    "somente_sap": 0,
+    "invalidos": 0,
+    "profile": {
+      "s4Only": 275,
+      "sapOnly": 0,
+      "both": 1,
+      "neither": 0
+    }
+  },
+  "cases": [
+    {
+      "eg": "3475",
+      "com": "635",
+      "sap": "38689",
+      "s4": "25055",
+      "demanda": null,
+      "realizadoOriginal": null,
+      "realizado": null,
+      "saldo": null,
+      "pendente": 4.8,
+      "pressao": null,
+      "estoqueSP": 0,
+      "estoqueComMalha": 0,
+      "producaoSP": 0,
+      "wsnpMes": 0,
+      "wsnpFuturo": 0,
+      "oferta": 0,
+      "malha": [],
+      "validacao": "Validado",
+      "status": "SKU sem demanda",
+      "obs": "Sem estoque e produção física SP · SKU sem demanda",
+      "err": "Sem estoque e produção elegíveis no recorte | Realizado O9 não localizado | Fair Share não calculável; indicador informativo. | SKU sem malha comercial"
+    },
+    {
+      "eg": "3715",
+      "com": "635",
+      "sap": "38691",
+      "s4": "25057",
+      "demanda": 46.26,
+      "realizadoOriginal": 16.03,
+      "realizado": 16.03,
+      "saldo": 30.229999999999997,
+      "pendente": 55.29480000000001,
+      "pressao": 1.5418244703847819,
+      "estoqueSP": 2558.5385201778804,
+      "estoqueComMalha": 2000.07,
+      "producaoSP": 2299.974,
+      "wsnpMes": null,
+      "wsnpFuturo": 1.7309999999999999,
+      "oferta": 2001.801,
+      "malha": [
+        "BR23"
+      ],
+      "validacao": "Validado",
+      "status": "Demanda comprometida no cenário bruto",
+      "obs": "Estoque SP sem malha 558,47 HL · Estoque e produção física SP · Primeira produção física 14/12/2026 · WSNP elegível 1,73 HL · primeiro bucket até 20/12/2026 · Realizado + pendente 154.18% da demanda (Buffer bruto) · Demanda excedida em 25,06 HL",
+      "err": "Produção em S3, S4 | WDSNP posterior ao D2: 1,73 HL; abastecimento previsto até 20/12/2026 (2ª quinzena) | Bucket entre meses excluído da oferta conservadora: 0,5 HL brutos."
+    },
+    {
+      "eg": "346080",
+      "com": "635",
+      "sap": "108427",
+      "s4": "89612",
+      "demanda": 4007.77,
+      "realizadoOriginal": 587.24,
+      "realizado": 587.24,
+      "saldo": 3420.5299999999997,
+      "pendente": 3342.0239999999994,
+      "pressao": 0.9804115505630311,
+      "estoqueSP": 9099.429355288332,
+      "estoqueComMalha": 73.29,
+      "producaoSP": 77400.03600000001,
+      "wsnpMes": null,
+      "wsnpFuturo": 532.735,
+      "oferta": 606.0250000000001,
+      "malha": [
+        "BR5W"
+      ],
+      "validacao": "Validado",
+      "status": "Potencial de inclusão · Buffer bruto",
+      "obs": "Estoque SP sem malha 9.026,14 HL · Estoque e produção física SP · Primeira produção física 10/12/2026 · WSNP elegível 532,74 HL · primeiro bucket até 20/12/2026 · Realizado + pendente 98.04% da demanda (Buffer bruto) · Saldo após pendente 78,51 HL · Potencial máximo antes de disputa: 78,51 HL",
+      "err": "Produção em S3, S4 | 81.900,04 HL SE/SP sem malha correspondente | WDSNP posterior ao D2: 532,74 HL; abastecimento previsto até 20/12/2026 (2ª quinzena) | Bucket entre meses excluído da oferta conservadora: 199,16 HL brutos."
+    },
+    {
+      "eg": "188565",
+      "com": "635",
+      "sap": "70975",
+      "s4": "26216",
+      "demanda": 38552.29,
+      "realizadoOriginal": 1689.05,
+      "realizado": 1689.05,
+      "saldo": 36863.24,
+      "pendente": 8994.0957,
+      "pressao": 0.2771079409290602,
+      "estoqueSP": 32660.262387610095,
+      "estoqueComMalha": 11573.146649999999,
+      "producaoSP": 75000.0783,
+      "wsnpMes": null,
+      "wsnpFuturo": 2723.98,
+      "oferta": 14297.126649999998,
+      "malha": [
+        "BR5W"
+      ],
+      "validacao": "Validado",
+      "status": "Potencial de inclusão · Buffer bruto",
+      "obs": "Estoque SP sem malha 21.087,12 HL · Estoque e produção física SP · Primeira produção física 10/12/2026 · WSNP elegível 2.723,98 HL · primeiro bucket até 20/12/2026 · Realizado + pendente 27.71% da demanda (Buffer bruto) · Saldo após pendente 27.869,14 HL · Potencial máximo antes de disputa: 11.573,15 HL",
+      "err": "Produção em S3, S4 | 97.600,11 HL SE/SP sem malha correspondente | WDSNP posterior ao D2: 2.723,98 HL; abastecimento previsto até 20/12/2026 (2ª quinzena) | Promoção: até 2026-12-13 | Bucket entre meses excluído da oferta conservadora: 1.137,52 HL brutos."
+    },
+    {
+      "eg": "3475",
+      "com": "476",
+      "sap": "38689",
+      "s4": "25055",
+      "demanda": null,
+      "realizadoOriginal": null,
+      "realizado": null,
+      "saldo": null,
+      "pendente": 4.8,
+      "pressao": null,
+      "estoqueSP": 0,
+      "estoqueComMalha": 0,
+      "producaoSP": 0,
+      "wsnpMes": 0,
+      "wsnpFuturo": 0,
+      "oferta": 0,
+      "malha": [],
+      "validacao": "Validado",
+      "status": "SKU sem demanda",
+      "obs": "Sem estoque e produção física SP · SKU sem demanda",
+      "err": "Sem estoque e produção elegíveis no recorte | Realizado O9 não localizado | Fair Share não calculável; indicador informativo. | SKU sem malha comercial"
+    },
+    {
+      "eg": "3715",
+      "com": "476",
+      "sap": "38691",
+      "s4": "25057",
+      "demanda": 46.26,
+      "realizadoOriginal": 16.03,
+      "realizado": 16.03,
+      "saldo": 30.229999999999997,
+      "pendente": 55.29480000000001,
+      "pressao": 1.5418244703847819,
+      "estoqueSP": 2558.5385201778804,
+      "estoqueComMalha": 2000.07,
+      "producaoSP": 2299.974,
+      "wsnpMes": null,
+      "wsnpFuturo": 4.3753,
+      "oferta": 2004.4452999999999,
+      "malha": [
+        "BR23"
+      ],
+      "validacao": "Validado",
+      "status": "Demanda comprometida no cenário bruto",
+      "obs": "Estoque SP sem malha 558,47 HL · Estoque e produção física SP · Primeira produção física 14/12/2026 · WSNP elegível 4,38 HL · primeiro bucket até 20/12/2026 · Realizado + pendente 154.18% da demanda (Buffer bruto) · Demanda excedida em 25,06 HL",
+      "err": "Produção em S3, S4 | WDSNP posterior ao D2: 4,38 HL; abastecimento previsto até 20/12/2026 (2ª quinzena) | Bucket entre meses excluído da oferta conservadora: 1,41 HL brutos."
+    },
+    {
+      "eg": "346080",
+      "com": "476",
+      "sap": "108427",
+      "s4": "89612",
+      "demanda": 4007.77,
+      "realizadoOriginal": 587.24,
+      "realizado": 587.24,
+      "saldo": 3420.5299999999997,
+      "pendente": 3342.0239999999994,
+      "pressao": 0.9804115505630311,
+      "estoqueSP": 9099.429355288332,
+      "estoqueComMalha": 73.29,
+      "producaoSP": 77400.03600000001,
+      "wsnpMes": null,
+      "wsnpFuturo": 218.8846,
+      "oferta": 292.1746,
+      "malha": [
+        "BR5W"
+      ],
+      "validacao": "Validado",
+      "status": "Potencial de inclusão · Buffer bruto",
+      "obs": "Estoque SP sem malha 9.026,14 HL · Estoque e produção física SP · Primeira produção física 10/12/2026 · WSNP elegível 218,88 HL · primeiro bucket até 20/12/2026 · Realizado + pendente 98.04% da demanda (Buffer bruto) · Saldo após pendente 78,51 HL · Potencial máximo antes de disputa: 78,51 HL",
+      "err": "Produção em S3, S4 | 81.900,04 HL SE/SP sem malha correspondente | WDSNP posterior ao D2: 218,88 HL; abastecimento previsto até 20/12/2026 (2ª quinzena) | Bucket entre meses excluído da oferta conservadora: 82,1 HL brutos."
+    },
+    {
+      "eg": "188565",
+      "com": "476",
+      "sap": "70975",
+      "s4": "26216",
+      "demanda": 38552.29,
+      "realizadoOriginal": 1689.05,
+      "realizado": 1689.05,
+      "saldo": 36863.24,
+      "pendente": 8994.0957,
+      "pressao": 0.2771079409290602,
+      "estoqueSP": 32660.262387610095,
+      "estoqueComMalha": 11573.146649999999,
+      "producaoSP": 75000.0783,
+      "wsnpMes": null,
+      "wsnpFuturo": 13322.58,
+      "oferta": 24895.726649999997,
+      "malha": [
+        "BR5W"
+      ],
+      "validacao": "Validado",
+      "status": "Potencial de inclusão · Buffer bruto",
+      "obs": "Estoque SP sem malha 21.087,12 HL · Estoque e produção física SP · Primeira produção física 10/12/2026 · WSNP elegível 13.322,58 HL · primeiro bucket até 20/12/2026 · Realizado + pendente 27.71% da demanda (Buffer bruto) · Saldo após pendente 27.869,14 HL · Potencial máximo antes de disputa: 11.573,15 HL",
+      "err": "Produção em S3, S4 | 97.600,11 HL SE/SP sem malha correspondente | WDSNP posterior ao D2: 13.322,58 HL; abastecimento previsto até 20/12/2026 (2ª quinzena) | Promoção: até 2026-12-13 | Bucket entre meses excluído da oferta conservadora: 5.383,13 HL brutos."
+    },
+    {
+      "eg": "3475",
+      "com": "109",
+      "sap": "38689",
+      "s4": "25055",
+      "demanda": null,
+      "realizadoOriginal": null,
+      "realizado": null,
+      "saldo": null,
+      "pendente": 4.8,
+      "pressao": null,
+      "estoqueSP": 0,
+      "estoqueComMalha": 0,
+      "producaoSP": 0,
+      "wsnpMes": 0,
+      "wsnpFuturo": 0,
+      "oferta": 0,
+      "malha": [],
+      "validacao": "Validado",
+      "status": "SKU sem demanda",
+      "obs": "Sem estoque e produção física SP · SKU sem demanda",
+      "err": "Sem estoque e produção elegíveis no recorte | Realizado O9 não localizado | Fair Share não calculável; indicador informativo. | SKU sem malha comercial"
+    },
+    {
+      "eg": "3715",
+      "com": "109",
+      "sap": "38691",
+      "s4": "25057",
+      "demanda": 46.26,
+      "realizadoOriginal": 16.03,
+      "realizado": 16.03,
+      "saldo": 30.229999999999997,
+      "pendente": 55.29480000000001,
+      "pressao": 1.5418244703847819,
+      "estoqueSP": 2558.5385201778804,
+      "estoqueComMalha": 0,
+      "producaoSP": 2299.974,
+      "wsnpMes": 0,
+      "wsnpFuturo": 0,
+      "oferta": 0,
+      "malha": [],
+      "validacao": "Validado",
+      "status": "Estoque SP sem malha",
+      "obs": "Estoque SP sem malha 2.558,54 HL · Estoque e produção física SP · Primeira produção física 14/12/2026 · Realizado + pendente 154.18% da demanda (Buffer bruto) · Demanda excedida em 25,06 HL · Estoque SP sem malha",
+      "err": "Sem estoque e produção elegíveis no recorte | 2.299,97 HL SE/SP sem malha correspondente | SKU sem malha comercial"
+    },
+    {
+      "eg": "346080",
+      "com": "109",
+      "sap": "108427",
+      "s4": "89612",
+      "demanda": 4007.77,
+      "realizadoOriginal": 587.24,
+      "realizado": 587.24,
+      "saldo": 3420.5299999999997,
+      "pendente": 3342.0239999999994,
+      "pressao": 0.9804115505630311,
+      "estoqueSP": 9099.429355288332,
+      "estoqueComMalha": 4834.5593574550785,
+      "producaoSP": 77400.03600000001,
+      "wsnpMes": null,
+      "wsnpFuturo": 440.226,
+      "oferta": 5274.785357455079,
+      "malha": [
+        "BR34"
+      ],
+      "validacao": "Validado",
+      "status": "Potencial de inclusão · Buffer bruto",
+      "obs": "Estoque SP sem malha 4.264,87 HL · Estoque e produção física SP · Primeira produção física 10/12/2026 · WSNP elegível 440,23 HL · primeiro bucket até 20/12/2026 · Realizado + pendente 98.04% da demanda (Buffer bruto) · Saldo após pendente 78,51 HL · Potencial máximo antes de disputa: 78,51 HL",
+      "err": "Produção em S3, S4 | 3.499,99 HL previstos até D2 (não adicionais) | 35.400,04 HL SE/SP sem malha correspondente | WDSNP posterior ao D2: 440,23 HL; abastecimento previsto até 20/12/2026 (2ª quinzena) | Bucket entre meses excluído da oferta conservadora: 177,94 HL brutos."
+    },
+    {
+      "eg": "188565",
+      "com": "109",
+      "sap": "70975",
+      "s4": "26216",
+      "demanda": 38552.29,
+      "realizadoOriginal": 1689.05,
+      "realizado": 1689.05,
+      "saldo": 36863.24,
+      "pendente": 8994.0957,
+      "pressao": 0.2771079409290602,
+      "estoqueSP": 32660.26238761009,
+      "estoqueComMalha": 0,
+      "producaoSP": 75000.0783,
+      "wsnpMes": 0,
+      "wsnpFuturo": 0,
+      "oferta": 0,
+      "malha": [],
+      "validacao": "Validado",
+      "status": "Estoque SP sem malha",
+      "obs": "Estoque SP sem malha 32.660,26 HL · Estoque e produção física SP · Primeira produção física 10/12/2026 · Realizado + pendente 27.71% da demanda (Buffer bruto) · Saldo após pendente 27.869,14 HL · Estoque SP sem malha",
+      "err": "Sem estoque e produção elegíveis no recorte | 97.600,11 HL SE/SP sem malha correspondente | Promoção: até 2026-12-13 | SKU sem malha comercial"
+    }
+  ],
+  "gnSabrina": 101,
+  "months": [
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11",
+    "2026-12"
+  ]
+}
