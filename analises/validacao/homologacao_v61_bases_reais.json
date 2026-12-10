@@ -927,5 +927,24 @@
       "headroom": 0,
       "status": "Estoque SP sem malha"
     }
-  ]
+  ],
+  "reconciliationFinal": {
+    "regionalStock": "42/42 reconciliados por união de origens abastecedoras; ver reconciliacao_estoque_regional_v61.json",
+    "comparisonFields": 504,
+    "matched": 504,
+    "unresolved": 0,
+    "initialDifferences": 21,
+    "scope": "Amostra de 14 SKUs por 3 comerciais; não é censo de todas as combinações."
+  },
+  "excel": {
+    "statusObservationFormulasGenerated": 120,
+    "syntax": "OK (verificador de parênteses e aspas do próprio exportador)",
+    "nativeExcelRecalculation": false,
+    "visualBrowserTest": false,
+    "example": {
+      "n": 6,
+      "status": "IF(A6=\"\",\"\",IF(O6=0,\"SKU fora da base exportada\",IF(COUNTIF($A$6:$A$65,A6)>1,\"SKU duplicado — validar\",IF(P6=\"Descontinuado\",\"Produto descontinuado\",IF(AND(B6<>\"\",NOT(ISNUMBER(F6))),\"Validar volume/unidade\",IF(AC6<>\"\",AC6,IF(NOT(AND(N6=\"Validado\",ISNUMBER(K6),ISNUMBER(H6),ISNUMBER(I6))),\"Necessário validar\",IF(AND(AND(ISNUMBER(AB6),ISNUMBER(I6),ISNUMBER(H6)),H6-I6-AB6<=0.0000001),\"Demanda comprometida no cenário bruto\",IF(AND(AND(ISNUMBER(AB6),ISNUMBER(I6),ISNUMBER(H6)),IF(ISNUMBER(F6),MAX(0,F6),0)>H6-I6-AB6+0.0000001),\"Negociar volume · acima do saldo após pendente\",IF(K6<=0.0000001,IF(AND(ISNUMBER(F6),F6>0.0000001),\"Zerar e recompor em outro\",IF(AA6=1,\"Sem estoque e produção\",\"Sem oferta AS elegível\")),IF(AND(AND(ISNUMBER(F6),F6>0.0000001),F6>K6+0.0000001),\"Atendimento parcial\",IF(AND(ISNUMBER(Q6),Q6>IF(ISNUMBER(F6),MAX(0,F6),0)+0.0000001,OR(NOT(AND(ISNUMBER(F6),F6>0.0000001)),IF(ISNUMBER(F6),MAX(0,F6),0)<=R6+0.0000001,AND(ISNUMBER(S6),S6>IF(ISNUMBER(F6),MAX(0,F6),0)+0.0000001,IF(ISNUMBER(F6),MAX(0,F6),0)<=S6*IF(AND(Y6=1,Z6>\"2026-12-14\"),0.7,0.6)+0.0000001))),IF(AND(ISNUMBER(F6),F6>0.0000001),IF(NOT(ISNUMBER(AB6)),\"Potencial de aumento · sem Buffer\",\"Potencial de aumento · Buffer bruto\"),IF(NOT(ISNUMBER(AB6)),\"Potencial de inclusão · sem Buffer\",\"Potencial de inclusão · Buffer bruto\")),IF(NOT(AND(ISNUMBER(F6),F6>0.0000001)),\"Aguardando proposta\",IF(OR(V6=1,F6>J6+0.0000001),\"OK rede\",\"OK comercial\"))))))))))))))",
+      "obs": "IF(A6=\"\",\"\",IF(AND(ISNUMBER(F6),ISNUMBER(H6),ISNUMBER(I6),F6>MAX(0,H6-I6-IF(ISNUMBER(AB6),AB6,0))+0.0000001),\"Sugestão: reduzir \"&TEXT(MAX(0,F6-MAX(0,H6-I6-IF(ISNUMBER(AB6),AB6,0))),\"0.0\")&\" HL para \"&TEXT(MAX(0,H6-I6-IF(ISNUMBER(AB6),AB6,0)),\"0.0\")&\" HL | \",\"\")&IF(OR(LEFT(L6,12)=\"Oportunidade\",LEFT(L6,9)=\"Potencial\"),L6&\" de até \"&TEXT(MAX(0,Q6-IF(ISNUMBER(F6),MAX(0,F6),0)),\"0.0\")&\" HL\"&IF(Y6=1,\" · item em promoção\",\"\")&IF(S6>IF(ISNUMBER(F6),MAX(0,F6),0)+0.0000001,\" · abaixo do saldo semanal S\"&T6,\"\")&IF(U6>IF(ISNUMBER(F6),MAX(0,F6),0)+0.0000001,\" · estoque agora: \"&TEXT(MAX(0,U6-IF(ISNUMBER(F6),MAX(0,F6),0)),\"0.0\")&\" HL\",IF(W6=1,IF(X6=1,\" · última semana (outlier)\",\" · 2ª quinzena\"),\"\"))&\" | \",IF(L6=\"Zerar e recompor em outro\",\"Reavaliar e recompor em outro SKU/origem validado | \",IF(L6=\"Atendimento parcial\",\"Déficit estimado de \"&TEXT(MAX(0,IF(ISNUMBER(F6),MAX(0,F6),0)-K6),\"0.0\")&\" HL | \",\"\")))&(IF(A6=\"\",\"\",\"base\")))"
+    }
+  }
 }
