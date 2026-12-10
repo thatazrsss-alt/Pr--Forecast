@@ -1205,7 +1205,8 @@ const h51fields={
  buffer:[['eg','EG cliente',/^cod loja$/],['name','Nome cliente',/^loja$/],['rede','Rede',/^rede acomp$/],['sku','SKU EG',/^cod prod$/],['product','Produto',/^nome prod$/],['hl','Volume pendente HL',/^vol hl$/]]
 };
 async function h51file(role,file){if(!file)return;try{let x=await h55classify(file);if(x.key!==role)throw Error('Arquivo reconhecido como '+x.key+', não '+role);await h55apply(x);$('h51msg').textContent=file.name+' integrado automaticamente.'}catch(e){$('h51msg').textContent='Não aplicado: '+e.message}finally{updateBatchCount()}}
-function h51integrate(role){let raw=h51.raw[role],map=raw.map||{};for(let k of ['eg','sku','hl',...(role==='cubo'?['date']:[])])if(!(k in map))throw Error('Campo obrigatório não selecionado: '+k);let valid=[],invalid=0,invalidHL=0,duplicates=0,seen=new Set();for(let r of raw.rows.slice(raw.hi+1)){if(!r||!r.some(present))continue;let get=k=>r[map[k]],eg=h51code(get('eg')),sku=h51sku(get('sku'),get('product'),raw.book),hl,month='';if(!h51valid(eg)&&[get('eg'),get('sku'),get('name'),r[0]].some(x=>/^(total|total geral|grand total)$/i.test(id(x))))continue;try{hl=nval(get('hl'));if(role==='cubo')month=dt(get('date'),raw.book).slice(0,7);if((role==='cubo'&&!h51valid(eg))||!sku||!Number.isFinite(hl))throw Error('chave');let key=JSON.stringify(r);if(seen.has(key))duplicates++;seen.add(key);valid.push({eg:h51valid(eg)?eg:'',sku,hl,month,name:id(get('name')),rede:id(get('rede')),product:id(get('product')),capture:map.capture===undefined?'':dt(get('capture'),raw.book),expiry:map.expiry===undefined?'':dt(get('expiry'),raw.book),gn:id(get('gn')),validity:id(get('validity'))})}catch{invalid++;if(Number.isFinite(hl))invalidHL+=hl}}if(role==='buffer'){h51.scope=false;const cb=$('h51scope');if(cb)cb.checked=false}h51[role]=valid;h51.diag[role]={valid:valid.length,invalid,invalidHL,duplicates,source:raw.file,sheet:raw.sheet,header:raw.hi+1,columns:Object.fromEntries(Object.entries(map).map(([k,i])=>[k,raw.rows[raw.hi][i]]))};h51rebuild()}
+function h56optionalDate(v,b){try{return present(v)?dt(v,b):''}catch{return ''}}
+function h51integrate(role){let raw=h51.raw[role],map=raw.map||{};for(let k of ['eg','sku','hl',...(role==='cubo'?['date']:[])])if(!(k in map))throw Error('Campo obrigatório não selecionado: '+k);let valid=[],invalid=0,invalidHL=0,duplicates=0,seen=new Set();for(let r of raw.rows.slice(raw.hi+1)){if(!r||!r.some(present))continue;let get=k=>r[map[k]],eg=h51code(get('eg')),sku=h51sku(get('sku'),get('product'),raw.book),hl,month='';if(!h51valid(eg)&&[get('eg'),get('sku'),get('name'),r[0]].some(x=>/^(total|total geral|grand total)$/i.test(id(x))))continue;try{hl=nval(get('hl'));if(role==='cubo')month=dt(get('date'),raw.book).slice(0,7);if((role==='cubo'&&!h51valid(eg))||!sku||!Number.isFinite(hl))throw Error('chave');let key=JSON.stringify(r);if(seen.has(key))duplicates++;seen.add(key);valid.push({eg:h51valid(eg)?eg:'',sku,hl,month,name:id(get('name')),rede:id(get('rede')),product:id(get('product')),capture:h56optionalDate(get('capture'),raw.book),expiry:h56optionalDate(get('expiry'),raw.book),gn:id(get('gn')),validity:id(get('validity'))})}catch{invalid++;if(Number.isFinite(hl))invalidHL+=hl}}if(role==='buffer'){h51.scope=false;const cb=$('h51scope');if(cb)cb.checked=false}h51[role]=valid;h51.diag[role]={valid:valid.length,invalid,invalidHL,duplicates,source:raw.file,sheet:raw.sheet,header:raw.hi+1,columns:Object.fromEntries(Object.entries(map).map(([k,i])=>[k,raw.rows[raw.hi][i]]))};h51rebuild()}
 function h51search(){let el=$('h51matches');if(!el)return;let q=norm($('h51query').value);let all=[...h51.clients.values()].filter(c=>!q||norm([c.eg,c.short,c.name,c.rede].join(' ')).includes(q)).sort((a,b)=>(a.eg===q?-1:b.eg===q?1:a.name.localeCompare(b.name,'pt-BR')));el.replaceChildren();for(let c of all.slice(0,40)){let b=document.createElement('button');b.type='button';b.className='chip';b.textContent=c.eg+' · '+c.name+' · '+(c.com?comLabel(c.com):'Comercial a validar')+(c.status?' · '+c.status:'');b.onclick=()=>h51select(c.eg);el.append(b)}$('h51count').textContent=all.length+' cliente(s) · até 40 exibidos'}
 function h51select(eg){let c=h51.clients.get(eg);if(!c)return;h51.selected=eg;networkFilter='';$('netName').value=c.eg+' — '+c.name;$('h51client').textContent=c.rede+' · EG '+c.eg+' · '+(c.com?comLabel(c.com):'Sem vínculo FUI; selecione o Comercial apenas se confirmado.');$('netCom').value=c.com||'';$('com').value=c.com||'';if(dataset)refreshPreview();h51refresh();h54client()}
 function h51context(){let n=networkList.find(x=>x.name===networkFilter);if(n?.eg)return {eg:n.eg,com:n.com};if(n)return {eg:'',com:n.com};return {eg:h51.selected||'',com:$('com').value}}
@@ -1277,7 +1278,7 @@ const E=id=>document.getElementById(id),month=()=>E('month').value,selected=new 
 const format=v=>Number.isFinite(v)?fmt(v):'—',pformat=v=>Number.isFinite(v)?pct(v):'—';
 const F=()=>h51.fui;
 function recent56(){
- const m=month(),last=[1,2,3].map(i=>h51prev(m,i)),cut=last[2]+'-01',ref=E('refdate')?.value||m+'-01',out=new Map();
+ const m=month(),last=[1,2,3].map(i=>h51prev(m,i)),cut=last[2]+'-01',ref=E('d2date')?.value||E('refdate')?.value||m+'-01',out=new Map();
  const item=k=>{if(!out.has(k))out.set(k,{hist:0,buffer:0,active:false,last:''});return out.get(k)};
  for(const x of h51.cubo)if(F().has(x.eg)&&last.includes(x.month)&&x.hl>0){let a=item(x.eg);a.hist+=x.hl;if(x.month>a.last)a.last=x.month}
  for(const x of h51.buffer)if(F().has(x.eg)&&x.hl>0){let a=item(x.eg);a.buffer+=x.hl;if(x.capture>=cut&&x.capture<=ref&&x.expiry>=ref&&!/vencid|expirad/i.test(x.validity||''))a.active=true}
@@ -1305,11 +1306,11 @@ function catalogDraw(){
 }
 function proposalDraw(){
  let t=E('netRows')?.closest('table'),head=t?.tHead?.rows[0];if(!head)return;
- const labels=[['dem','Demanda AS HL'],['real','Realizado AS HL'],['stock','D2 SP HL'],['future','Produção futura SP HL'],['offer','Oferta AS HL'],['buffer','Pendente total HL'],['client','Pendente cliente HL'],['hist1','Hist. M-1 HL'],['hist','Média 3M HL'],['histcom','Média 3M comercial HL'],['growth','Vs. média 3M'],['pressure','Pressão AS*'],['after','Pressão após proposta*']];
+ const labels=[['dem','Demanda AS HL'],['real','Realizado AS HL'],['stock','D2 SP HL'],['future','Produção futura SP HL'],['offer','Oferta AS HL'],['buffer','Pendente total HL'],['client','Pendente cliente HL'],['hist1','Hist. M-1 HL'],['hist2','Hist. M-2 HL'],['hist3','Hist. M-3 HL'],['hist','Média 3M HL'],['histcom','Média 3M comercial HL'],['pendcom','Pendente comercial HL'],['growth1','Vs. M-1'],['growth','Vs. média 3M'],['pressure','Pressão AS*'],['after','Pressão após proposta*']];
  const before=head.querySelector('th:last-child');for(let [k,v] of labels)addHead(head,k,v,before);
  for(let tr of E('netRows').querySelectorAll('tr')){let row=networkRows.find(x=>x.id===Number(tr.dataset.row));if(!row)continue;let net=networkList.find(n=>n.name===row.rede);if(!net||!F().has(net.eg)){tr.hidden=true;continue}let o=networkResult(row),p=pressure56(o),sku=id(row.eg),h=h51hist(net.eg,'',sku,month()),hc=h51hist('',net.com,sku,month()),prop=o?.proposta_hl,after=Number.isFinite(p.ratio)&&Number.isFinite(prop)?p.ratio+prop/o.demanda_as:null;
- let values=[o?.demanda_as,o?.realizado_as,stockHL45(o),productionHL45(o),o?.disponibilidade_as,p.b,h51.diag.buffer?(h51.pendEG.get(h51key(net.eg,sku))??null):null,h?.v[0],h?.avg,hc?.avg,h51ratio(prop,h?.avg),p.ratio,after];
- let anchor=tr.querySelector('.nd')?.closest('td');for(let i=0;i<labels.length;i++){let k=labels[i][0],c=addCell(tr,k,['growth','pressure','after'].includes(k)?pformat(values[i]):format(values[i]),anchor);if(['pressure','after'].includes(k))c.title=scopeNote();if(k==='after')c.title+=' · supõe proposta adicional ao pendente'}
+ let values=[o?.demanda_as,o?.realizado_as,stockHL45(o),productionHL45(o),o?.disponibilidade_as,p.b,h51.diag.buffer?(h51.pendEG.get(h51key(net.eg,sku))??null):null,h?.v[0],h?.v[1],h?.v[2],h?.avg,hc?.avg,h51.diag.buffer?(h51.pendCom.get(h51key(net.com,sku))??null):null,h51ratio(prop,h?.v[0]),h51ratio(prop,h?.avg),p.ratio,after];
+ let anchor=tr.querySelector('.nd')?.closest('td');for(let i=0;i<labels.length;i++){let k=labels[i][0],c=addCell(tr,k,['growth1','growth','pressure','after'].includes(k)?pformat(values[i]):format(values[i]),anchor);if(['pressure','after'].includes(k))c.title=scopeNote();if(k==='after')c.title+=' · supõe proposta adicional ao pendente'}
  let cell=tr.querySelector('[data-metric38="status"]');if(cell&&o&&/Necessário validar/.test(o.status||'')){let note=document.createElement('small');note.className='v56-reason';note.textContent=reasons56(o);cell.append(note)}
  }
 }
@@ -1340,9 +1341,11 @@ E('v56Add').onclick=register56;E('v56Desk').addEventListener('keydown',ev=>{if(e
 for(let k of ['v56Q','v56GN','v56Com','v56Recent'])E(k).addEventListener(k==='v56Q'?'input':'change',()=>{pg=0;draw56()});
 E('v56All').onclick=()=>{for(let c of visible)if(c.com&&!networkList.some(n=>n.eg===c.eg))selected.add(c.eg);draw56()};E('v56Clear').onclick=()=>{selected.clear();draw56()};E('v56Prev').onclick=()=>{pg--;draw56()};E('v56Next').onclick=()=>{pg++;draw56()};E('v56Go').onclick=()=>showStep('consulta');
 h51search=function(){draw56()};
-const oldRefresh=h51refresh;h51refresh=function(){draw56();catalogDraw();proposalDraw()};
-const oldPreview=renderPreview;renderPreview=function(){oldPreview();catalogDraw()};
+h51refresh=function(){if(!E('redes').hidden)draw56();catalogDraw();proposalDraw()};
+const oldPreview=renderPreview;renderPreview=function(){oldPreview();catalogDraw();restrictSelect56()};
 const oldMetric=renderNetworkMetrics;renderNetworkMetrics=function(){oldMetric();proposalDraw()};
+function restrictSelect56(){if(!h51.diag.fui)return;let allowed=new Set(networkList.filter(n=>F().has(n.eg)).map(n=>n.name));for(let el of [E('selectionNet38'),E('netFilter38'),E('exNet'),...E('netRows').querySelectorAll('.nr')])if(el){for(let opt of [...el.options])if(opt.value&&!allowed.has(opt.value))opt.remove();}}
+const oldNet=renderNetwork;renderNetwork=function(){oldNet();restrictSelect56()};
 E('registration38')?.classList.add('v56-reg-old');
 E('h51query')?.closest('.lookupBox')?.classList.add('v56-reg-old');
 E('h54clientRows')?.closest('details')?.classList.add('v56-reg-old');
@@ -1356,13 +1359,14 @@ const go=showStep;showStep=function(k){
  if(k==='previsao')k='consulta';go(k);document.body.dataset.forecastStep=k;
  if(k==='consulta'){
   if(shared.parentNode!==mount)mount.append(shared);pre.hidden=false;
-  let n=networkList.find(n=>n.name===networkFilter&&F().has(n.eg))||networkList.find(n=>F().has(n.eg));if(n){networkFilter=n.name;h51.selected=n.eg;if(E('com').value!==n.com)E('com').value=n.com;if(dataset)refreshPreview()}renderNetwork();
+  let n=networkList.find(n=>n.name===networkFilter&&F().has(n.eg))||networkList.find(n=>F().has(n.eg));if(!n){networkFilter='';h51.selected=''}if(n){networkFilter=n.name;h51.selected=n.eg;if(E('com').value!==n.com)E('com').value=n.com;if(dataset)refreshPreview()}renderNetwork();
  }else pre.hidden=true;
  for(let id of ['painel','originPanel','weeklyPanel'])if(E(id))E(id).hidden=k!=='executivo';
  if(k==='redes')draw56();
+ if(k==='executivo'&&dataset)renderNetworkOrigin44();
 };
 const send=E('sendSelection');send.textContent='Incluir SKUs na proposta';send.onclick=()=>{let {net,codes}=selectionContext44();if(!net||!F().has(net.eg)||!codes.length)return;let n=0;for(let eg of codes){if(!networkRows.some(r=>r.rede===net.name&&id(r.eg)===eg)){networkRows.push({id:++networkSeq,rede:net.name,eg,vol:'',unit:'CX',nota:''});n++}picked.delete(eg)}networkFilter=net.name;renderNetwork();renderPreview();E('sharedMsg37').textContent=n+' SKU(s) incluído(s). Volumes existentes preservados.';mount.scrollIntoView({block:'start',behavior:'smooth'})};
-E('month').addEventListener('change',draw56);
+E('month').addEventListener('change',draw56);E('d2date').addEventListener('change',draw56);
 const selector=E('selectionNet38');selector?.addEventListener('change',()=>{let n=networkList.find(n=>n.name===selector.value);if(n&&F().has(n.eg)){networkFilter=n.name;h51.selected=n.eg;renderNetwork()}});
 E('netFilter38')?.addEventListener('change',()=>{let n=networkList.find(n=>n.name===networkFilter);if(n&&F().has(n.eg)){h51.selected=n.eg;E('com').value=n.com;if(dataset)refreshPreview()}});
 draw56();
