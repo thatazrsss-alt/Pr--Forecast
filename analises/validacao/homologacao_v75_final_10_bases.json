@@ -1,0 +1,366 @@
+{
+  "version": "v75",
+  "html_blob": "c42e65376123220475e60d98433b0f63524d04bc",
+  "html": "analises/atual/Forecast_AS_v75_DIRECIONAL_PEDIDO.html",
+  "matrix": "analises/validacao/forecast_v75_matriz_decisao_2026-12.csv",
+  "matrixRows": 5343,
+  "scope": "Leitura independente dos 10 arquivos originais e execução das funções do motor, com stubs DOM. Não é execução do navegador nem recálculo nativo Excel.",
+  "inventory": {
+    "cad": {
+      "name": "CAD Outubro 26.xlsx",
+      "sha": "8550afa132c5827e4b72056a753a8a5c6658816e",
+      "rows": {
+        "CAD": 9762
+      }
+    },
+    "o9": {
+      "name": "Dinamica O9 total.1.1.xlsx",
+      "sha": "814f1aebfb980b187d4970a760c23763aa67fb39",
+      "rows": {
+        "Demanda total": 278,
+        "Demanda realizada": 290
+      }
+    },
+    "estoque": {
+      "name": "Halking.xlsx",
+      "sha": "6a3b52af62beb9c80082529e149575762e6d5dfb",
+      "rows": {
+        "Export": 11382
+      }
+    },
+    "malha": {
+      "name": "Alocação WSNP.zip.xlsx",
+      "sha": "ba07ccceb342943a72931149f2958f2a417432cd",
+      "rows": {
+        "Alocação WSNP": 117866
+      }
+    },
+    "producao": {
+      "name": "Produção 07.12.xlsx",
+      "sha": "d07ef2a6b2260a9b2a9b114f4ec39334e44dd4b2",
+      "rows": {
+        "Planilha1": 4287
+      }
+    },
+    "promocoes": {
+      "name": "APOIO - Calendário.xlsx",
+      "sha": "2a738a722ef89b29103d74c9997f1de084638f9e",
+      "rows": {
+        "Cerveja": 373,
+        "NAB": 104,
+        "C&C": 40
+      }
+    },
+    "weekly": {
+      "name": "2026.12.9_08.49 ExportReportMeshPlanning.csv",
+      "sha": "e12720dd7f7fddb39b1916daa6b28815e8183088",
+      "rows": {
+        "CSV": 7097
+      }
+    },
+    "fui": {
+      "name": "FUI AS.xlsx",
+      "sha": "11f0ec09687726901f51ea023ca6002cf4543e08",
+      "rows": {
+        "Planilha1": 1410
+      }
+    },
+    "cubo": {
+      "name": "Cubo Hl.xlsx",
+      "sha": "adc7a5bd2952b6e18ad9677e918056ab47aed6b4",
+      "rows": {
+        "Export": 45214
+      }
+    },
+    "buffer": {
+      "name": "Volume_Pendente_09-12-2026.csv",
+      "sha": "1ce2622d02d64171f1886c4ff1629730bf78a9a7",
+      "rows": {
+        "CSV": 19226
+      }
+    }
+  },
+  "normalized": {
+    "cad": 9347,
+    "o9_total": 273,
+    "o9_realizado": 285,
+    "estoque": 11378,
+    "malha": 1368,
+    "producao": 2906,
+    "promocoes": 200
+  },
+  "summary": {
+    "count": 411,
+    "pairs": 5343,
+    "known": 4510,
+    "d": 863971.1200000005,
+    "r": 156428.29999999987,
+    "p": 855644.1388940006,
+    "free": 203133.04253600008,
+    "stock": 2908605.8319021673,
+    "wsnp": 349672.04740000004,
+    "offer": 3258277.8793021697,
+    "demN": 272,
+    "realN": 281,
+    "pendN": 411,
+    "freeN": 265,
+    "hist": {
+      "4": 153296.63854000004,
+      "5": 145414.12501999995
+    },
+    "histN": {
+      "4": 154,
+      "5": 154
+    },
+    "status": [
+      [
+        "Sem oferta nos comerciais validados · cobertura parcial",
+        229
+      ],
+      [
+        "Oferta parcialmente validada",
+        181
+      ],
+      [
+        "Oferta não validada",
+        1
+      ]
+    ],
+    "conflicts": 0
+  },
+  "decisions": {
+    "Não subir pedido": 3849,
+    "Subir somente após alinhamento": 628,
+    "Validar antes de subir": 866
+  },
+  "confirmedScenario": {
+    "Não subir pedido": 3849,
+    "Potencial de pedido": 387,
+    "Subir somente após alinhamento": 241,
+    "Validar antes de subir": 866
+  },
+  "potential": {
+    "grossPositive": 628,
+    "netPositive": 387,
+    "netZero": 241,
+    "netSkus": 79
+  },
+  "hist": {
+    "client": 6931506.782940216,
+    "rede": 6931506.782940173,
+    "commercial": 1465781.6557099929,
+    "clientKeys": 28945,
+    "redeKeys": 20187
+  },
+  "coverage": {
+    "histLinked": 1465781.6557100003,
+    "histUnlinked": 5465725.127229989,
+    "bufferLinked": 254468.72091000038,
+    "bufferUnlinked": 609465.7250440004
+  },
+  "diag": {
+    "cubo": {
+      "valid": 45210,
+      "invalid": 0,
+      "invalidHL": 0,
+      "duplicates": 0,
+      "totalizers": 1,
+      "totalizerHL": 7993724.141982395,
+      "invalidExamples": [],
+      "metadataRows": 1,
+      "detailRows": 45210,
+      "detailHL": 6931506.782940274,
+      "recoveredS4": 61,
+      "recoveredHL": 5058.027520000002,
+      "unmappedS4": [],
+      "detailVsTotalHL": -1062217.359042121,
+      "linkedHL": 6931506.782940274,
+      "politicaDuplicados": "Preservar registros da fonte",
+      "source": "Cubo Hl.xlsx",
+      "sheet": "Export",
+      "header": 1,
+      "columns": {
+        "eg": "cod_eg_do_cliente",
+        "sku": "cod_eg",
+        "date": "data",
+        "hl": "qtd_hl",
+        "name": "nome_fantasia_cliente",
+        "product": "desc_produto_completa",
+        "s4": "cod_s4",
+        "order": "pedido_erp_cliente",
+        "rede": "cod_rede_pdv"
+      }
+    },
+    "buffer": {
+      "valid": 19223,
+      "invalid": 1,
+      "invalidHL": 0,
+      "duplicates": 42,
+      "totalizers": 1,
+      "totalizerHL": 863934.445954,
+      "invalidExamples": [
+        {
+          "linha": 18888,
+          "eg": "910120",
+          "skuOriginal": "0",
+          "hl": 0,
+          "motivo": "chave"
+        }
+      ],
+      "metadataRows": 0,
+      "detailRows": 0,
+      "detailHL": 0,
+      "recoveredS4": 0,
+      "recoveredHL": 0,
+      "unmappedS4": [],
+      "detailVsTotalHL": null,
+      "linkedHL": 863934.4459539835,
+      "politicaDuplicados": "Manter todas as linhas no pendente",
+      "source": "Volume_Pendente_09-12-2026.csv",
+      "sheet": "CSV",
+      "header": 1,
+      "columns": {
+        "eg": "CÓD LOJA",
+        "sku": "COD_PROD",
+        "hl": "VOL HL",
+        "name": "LOJA",
+        "product": "NOME_PROD",
+        "rede": "REDE_ACOMP",
+        "redeCode": "CÓD REDE",
+        "capture": "DATA CAPTURA",
+        "expiry": "DATA VALIDADE",
+        "kam": "NOME_KAM",
+        "order": "Nº PEDIDO",
+        "origin": "ORIGEM",
+        "validity": "VALIDADE OK",
+        "pendingStatus": "PENDENTE / ERRO"
+      }
+    },
+    "fui": {
+      "rows": 1409,
+      "conflicts": 0,
+      "header": 1,
+      "columns": {
+        "short": "EG sem Digito",
+        "name": "Nome Fantasia",
+        "com": "Cód. Operação",
+        "comName": "CDD",
+        "rede": "Nome_Rede_Acomp",
+        "bandeira": "Bandeira Rede",
+        "status": "Status EG",
+        "central": "Central de Entrega",
+        "region": "Região",
+        "gn": "Nome_Completo_GN",
+        "gnShort": "Nome_GN",
+        "eg": "Cod Loja"
+      }
+    }
+  },
+  "sonda": {
+    "eg": "591475",
+    "name": "Sonda Supermercado",
+    "rede": "SONDA",
+    "short": "",
+    "gn": "Sabrina",
+    "gnShort": "Sabrina",
+    "gnSource": "FUI da rede",
+    "com": "635",
+    "comSource": "Buffer CDD + FUI da rede",
+    "unlinked": false,
+    "manual": false,
+    "status": "Vínculo automático por evidência"
+  },
+  "testProposals": [
+    {
+      "sku": "188565",
+      "p": 1000,
+      "decision": "Subir somente após alinhamento",
+      "reason": "Projeção mensal cliente 1.000 HL supera média 3M 209,1 HL em mais de 50%",
+      "action": "Validar incremento com a rede e Comercial",
+      "details": "Saldo AS após pendente 27.869,1 HL · Oferta elegível 14.297,1 HL · Pendente vinculado ao comercial 0 HL · Pendente do SKU sem comercial identificado 8.656,3 HL; incluído no cenário conservador como possível disputa · Cenário após carteira vinculada e sem vínculo 5.640,8 HL (sensibilidade, não reserva) · Oferta até fim da promoção 11.573,1 HL · Buffer bruto: decisão preliminar até confirmar escopo · Projeção mensal cliente 1.000 HL supera média 3M 209,1 HL em mais de 50% · Pedido isolado supera média 3M da rede em mais de 50%",
+      "limit": 11573.146649999999,
+      "conservative": 5640.84115,
+      "hist": {
+        "v": [
+          0,
+          0,
+          627.3618000000001
+        ],
+        "avg": 209.12060000000005
+      },
+      "rede": {
+        "v": [
+          0,
+          0,
+          627.3618000000001
+        ],
+        "avg": 209.12060000000005
+      }
+    },
+    {
+      "sku": "3715",
+      "p": 10,
+      "decision": "Não subir pedido",
+      "reason": "Realizado + pendente excedem demanda em 25,1 HL",
+      "action": "Não ampliar sem revisar demanda",
+      "details": "Saldo AS após pendente -25,1 HL · Oferta elegível 2.001,8 HL · Pendente vinculado ao comercial 0 HL · Pendente do SKU sem comercial identificado 52,4 HL; incluído no cenário conservador como possível disputa · Cenário após carteira vinculada e sem vínculo 1.949,4 HL (sensibilidade, não reserva) · Buffer bruto: decisão preliminar até confirmar escopo",
+      "limit": 0,
+      "conservative": 0,
+      "hist": {
+        "v": [
+          57.25440000000001,
+          0,
+          0
+        ],
+        "avg": 19.084800000000005
+      },
+      "rede": {
+        "v": [
+          57.25440000000001,
+          0,
+          0
+        ],
+        "avg": 19.084800000000005
+      }
+    },
+    {
+      "sku": "89193",
+      "p": 100,
+      "decision": "Subir somente após alinhamento",
+      "reason": "Buffer bruto ainda não conciliado",
+      "action": "Avaliar até 1.261,2 HL no cenário conservador; confirmar carteira",
+      "details": "Saldo AS após pendente 2.003 HL · Oferta elegível 3.003 HL · Pendente vinculado ao comercial 0 HL · Pendente do SKU sem comercial identificado 1.741,8 HL; incluído no cenário conservador como possível disputa · Cenário após carteira vinculada e sem vínculo 1.261,2 HL (sensibilidade, não reserva) · Buffer bruto: decisão preliminar até confirmar escopo",
+      "limit": 2003.0479999999993,
+      "conservative": 1261.2067503447643,
+      "hist": {
+        "v": [
+          0,
+          269.56800000000004,
+          93.31200000000001
+        ],
+        "avg": 120.96000000000002
+      },
+      "rede": {
+        "v": [
+          0,
+          269.56800000000004,
+          93.31200000000001
+        ],
+        "avg": 120.96000000000002
+      }
+    },
+    {
+      "sku": "3475",
+      "p": 10,
+      "decision": "Não subir pedido",
+      "reason": "SKU sem demanda AS",
+      "action": "Não subir sem demanda",
+      "details": "Oferta elegível 0 HL · Pendente vinculado ao comercial 0 HL · Pendente do SKU sem comercial identificado 4,8 HL; incluído no cenário conservador como possível disputa · Cenário após carteira vinculada e sem vínculo 0 HL (sensibilidade, não reserva) · Buffer bruto: decisão preliminar até confirmar escopo · Sem referência histórica positiva para cliente/rede",
+      "limit": null,
+      "conservative": null,
+      "hist": null,
+      "rede": null
+    }
+  ],
+  "errors": []
+}
