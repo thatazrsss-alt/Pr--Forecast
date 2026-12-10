@@ -1,0 +1,67 @@
+{
+  "base": "V75",
+  "candidate": "analises/atual/Forecast_AS_v75_1_CANDIDATA.html",
+  "candidateCommit": "b6b091cd46e9de5d5ced1ea21ea9a8ae77940c70",
+  "matrixBlob": "35035f73f3dc8e3bd8d944c0c45dfc26d497de49",
+  "auditScope": "Releitura integral do CSV V75; testes unitários sintéticos do motor JS V75.1 e compilação dos 16 scripts. Não houve nova ingestão das dez bases nem recálculo Excel nativo nesta rodada.",
+  "counts": {
+    "rows": 5343,
+    "uniquePairs": 5343,
+    "sku": 411,
+    "commercials": 13,
+    "validatedPairs": 4510
+  },
+  "checks": {
+    "duplicatePairs": 0,
+    "invalidColumnCount": 0,
+    "macroConflicts": 0,
+    "balanceMismatches": 0,
+    "offerComponentMismatches": 0,
+    "limitAboveOffer": 0,
+    "limitAboveBalance": 0,
+    "conservativeAboveGross": 0,
+    "potentialAboveConservative": 0,
+    "positivePotentialInBlockedOrValidate": 0,
+    "reasonStatusMismatch": 0,
+    "emptyObservation": 0
+  },
+  "totals": {
+    "demandHL": 863971.12,
+    "realizedHL": 156428.3,
+    "pendingHL": 855644.138894,
+    "offerHL": 3258277.87930217
+  },
+  "meshMissing": [
+    "402",
+    "675"
+  ],
+  "cubo": {
+    "detailHL": 6931506.782940274,
+    "sourceTotalHL": 7993724.141982395,
+    "differenceHL": -1062217.359042121,
+    "source": "relatório de execução V75, não relido nesta rodada"
+  },
+  "candidateTests": {
+    "scriptsCompiled": 16,
+    "passed": 9,
+    "total": 9,
+    "cases": [
+      "histórico ausente informativo",
+      "crescimento histórico",
+      "demanda comprometida",
+      "excede bruto e cenário zero",
+      "excede bruto com cenário positivo",
+      "buffer bruto",
+      "WSNP",
+      "sem proposta",
+      "sem malha"
+    ]
+  },
+  "remaining": [
+    "Conciliar linha Total original do Cubo",
+    "Validar escopo do Buffer",
+    "Reabrir HTML com 10 fontes em navegador",
+    "Recalcular Excel nativo e confirmar paridade dos direcionais; candidato altera motor HTML, não fórmulas Excel",
+    "Reexecutar matriz real V75.1; V75 permanece atual"
+  ]
+}
