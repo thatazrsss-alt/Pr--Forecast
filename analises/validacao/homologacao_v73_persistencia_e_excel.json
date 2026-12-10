@@ -1,0 +1,64 @@
+{
+  "version": "v73",
+  "htmlBlob": "d72efdab0540199e180bf55fe82a76dfc44a2389",
+  "htmlCommit": "fea5d8c73f188cb778463b9e506f261b96a1efa3",
+  "status": "Candidata final — homologação técnica de persistência e agregação; aceite operacional pendente",
+  "changes": [
+    "Portable HTML rebuilds from pristine DOM captured before first script initializes, appending the 25 marked source scripts/styles in original order.",
+    "No runtime-created elements are serialized into subsequent HTML copies.",
+    "JSON session v21 validates all ten distinct source roles before clearing current raw source pointers.",
+    "Saving is blocked during source hydration.",
+    "Engine and directional rules unchanged from v72."
+  ],
+  "tests": {
+    "scriptSyntax": 15,
+    "markedSourceNodes": 25,
+    "browserIsolated": {
+      "browser": "Chromium headless",
+      "method": "page.set_content with exact buildPortable73 implementation and representative static/dynamic markup; file:// blocked by environment",
+      "saveReopenCycles": 3,
+      "syntheticFiles": 10,
+      "payloadExact": true,
+      "dynamicDuplicateIds": 0,
+      "pageErrors": 0
+    },
+    "realExportExcelStructure": {
+      "source": "V70 real CSV exports, V73 actual aggregateSheets70 function",
+      "rows": {
+        "sku": 411,
+        "commercial": 13,
+        "detail": 5343,
+        "kpi": 21
+      },
+      "uniquePairs": 5343,
+      "generatedFormulaCount": 7107,
+      "maxFormulaLength": 2562,
+      "formulaBalance": "pass",
+      "nativeExcelRecalculation": false
+    },
+    "numeric": {
+      "demandHL": 863971.1200000006,
+      "realizedHL": 156428.3,
+      "pendingHL": 855644.1388940006,
+      "offerBySkuHL": 3258277.8793021697,
+      "offerByCommercialHL": 3258277.8793021697,
+      "offerByDetailHL": 3258277.8793021734
+    }
+  },
+  "inherited": {
+    "v72DirectionCorrections": 388,
+    "affectedSku": 66,
+    "meshMissing": [
+      "402",
+      "675"
+    ],
+    "source": "homologacao_v72_fechamento.json"
+  },
+  "limitations": [
+    "No full browser run with ten actual source files; GitHub source accessible via connector but not directly in browser/container; file:// blocked in local browser.",
+    "Formula generation and CSV reconciliation tested, not actual Excel application recalculation or full XLSX packaging.",
+    "Cubo detail qtd_hl remains source of truth; source totalizer discrepancy unexplained.",
+    "Buffer scope must be confirmed; availability is commercial eligibility sum, not physical reserved inventory.",
+    "No new full raw-source motor recalculation; V70 remains real data baseline."
+  ]
+}
