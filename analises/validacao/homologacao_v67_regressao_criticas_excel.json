@@ -1,0 +1,166 @@
+{
+  "version": "v67",
+  "htmlBlob": "1348193fdd28c6c0007fe60a954664f28943dc77",
+  "scope": "Code comparison with previous v66 audit, execution of comment66 synthetic cases, JS syntax compilation, static controls; not a browser or Excel end-to-end test.",
+  "regressions": [
+    {
+      "function": "originRows42",
+      "identicalToV66": true
+    },
+    {
+      "function": "stockRows65",
+      "identicalToV66": true
+    },
+    {
+      "function": "stockValues65",
+      "identicalToV66": true
+    },
+    {
+      "function": "regionalSupply45",
+      "identicalToV66": true
+    },
+    {
+      "function": "allowedStock44",
+      "identicalToV66": true
+    },
+    {
+      "function": "productionCalendar",
+      "identicalToV66": true
+    },
+    {
+      "function": "productionContext47",
+      "identicalToV66": true
+    },
+    {
+      "function": "readWeekly42",
+      "identicalToV66": true
+    },
+    {
+      "function": "excelOrigin64",
+      "identicalToV66": true
+    },
+    {
+      "function": "sourceSnapshot65",
+      "identicalToV66": true
+    },
+    {
+      "function": "completeSources65",
+      "identicalToV66": true
+    }
+  ],
+  "cases": [
+    {
+      "label": "Sem demanda",
+      "expected": "SKU sem demanda",
+      "actual": "SKU sem demanda",
+      "ok": true,
+      "action": "Avaliar inclusão de demanda com estoque existente"
+    },
+    {
+      "label": "Sem malha SP",
+      "expected": "Estoque SP sem malha: 42 HL",
+      "actual": "Estoque SP sem malha: 42 HL",
+      "ok": true,
+      "action": "Solicitar avaliação de malha"
+    },
+    {
+      "label": "Mesh não carregado",
+      "expected": "Mesh não cobre o recorte",
+      "actual": "Mesh não cobre o recorte",
+      "ok": true,
+      "action": "Atualizar malha comercial"
+    },
+    {
+      "label": "WSNP ausente",
+      "expected": "WSNP não integrada para o mês",
+      "actual": "WSNP não integrada para o mês",
+      "ok": true,
+      "action": "Atualizar alocação"
+    },
+    {
+      "label": "Pressão acima da demanda",
+      "expected": "Realizado + pendente acima da demanda em 5 HL",
+      "actual": "Realizado + pendente acima da demanda em 5 HL",
+      "ok": true,
+      "action": "Não ampliar volume"
+    },
+    {
+      "label": "Déficit de oferta",
+      "expected": "Atendimento parcial: déficit 10 HL",
+      "actual": "Atendimento parcial: déficit 10 HL",
+      "ok": true,
+      "action": "Adequar proposta à oferta"
+    },
+    {
+      "label": "Oferta por estoque",
+      "expected": "Estoque com malha cobre a proposta",
+      "actual": "Estoque com malha cobre a proposta",
+      "ok": true,
+      "action": "Manter volume"
+    },
+    {
+      "label": "Oferta por WSNP",
+      "expected": "Cobertura estimada com WSNP até S3",
+      "actual": "Cobertura estimada com WSNP até S3",
+      "ok": true,
+      "action": "Acompanhar abastecimento"
+    },
+    {
+      "label": "Não calculada",
+      "expected": "Disponibilidade não calculada",
+      "actual": "Disponibilidade não calculada",
+      "ok": true,
+      "action": "Conferir base específica"
+    },
+    {
+      "label": "Descontinuado",
+      "expected": "Produto descontinuado",
+      "actual": "Produto descontinuado",
+      "ok": true,
+      "action": "Não ampliar proposta"
+    }
+  ],
+  "syntax": {
+    "scripts": 15,
+    "errors": 0
+  },
+  "controls": [
+    {
+      "id": "saveHTML37",
+      "present": true
+    },
+    {
+      "id": "saveHTMLBase37",
+      "present": true
+    },
+    {
+      "id": "saveSession",
+      "present": true
+    },
+    {
+      "id": "exportAll",
+      "present": true
+    },
+    {
+      "id": "redeCsv67",
+      "present": true
+    },
+    {
+      "id": "agCsv67",
+      "present": true
+    },
+    {
+      "id": "import44",
+      "present": true
+    }
+  ],
+  "excel": {
+    "test": "Actual h51excel before DOM mutation with sample data; actual sheetXml and cell functions, four sheets emitted, 86 formula cells; mean and ratio formula checked. Full ZIP packaging and Excel recalculation not executed."
+  },
+  "previousAudit": "analises/validacao/homologacao_v66_origens_persistencia.json",
+  "cuboAudit": "analises/validacao/homologacao_v67_cubo_rede_sku.json",
+  "blockers": [
+    "Cubo source total differs from sum of all detailed rows by 1062217.359042121 HL.",
+    "Browser interaction, full Excel generation and re-open complete session not tested end-to-end."
+  ]
+}
