@@ -1,0 +1,46 @@
+{
+  "version": "v68",
+  "htmlBlob": "97c27e8a4f985fbc58e4c3f75a8c517f0f7d84d5",
+  "sourceCubo": "adc7a5bd2952b6e18ad9677e918056ab47aed6b4",
+  "scope": "Independent Cubo read; S4 fallback map reused from validated v67; executed actual v68 network/client and aggregate functions without DOM. Commercial historical mapping and full XLSX/HTML roundtrip not exercised.",
+  "cubo": {
+    "detailRows": 45210,
+    "detailHL": 6931506.782940274,
+    "policy": "Sum qtd_hl detail by business keys; source totalizer ignored for managerial homologation."
+  },
+  "sonda": {
+    "client": "591475",
+    "rede": "21",
+    "skuCases": 106,
+    "duplicateInput": 212,
+    "output": 106,
+    "networkMismatch": 0,
+    "clientMismatch": 0,
+    "networkM1": 9122.220269999998,
+    "networkAvg3": 11294.359873333326,
+    "clientM1": 9122.220269999998,
+    "clientAvg3": 11294.359873333326
+  },
+  "syntaxScripts": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "blockers": [
+    "Browser interaction and full HTML re-open with ten actual files not exercised.",
+    "Excel ZIP packaging, open and recalculation not exercised.",
+    "Summary is restricted to one commercial; no cross-commercial physical reservation."
+  ]
+}
