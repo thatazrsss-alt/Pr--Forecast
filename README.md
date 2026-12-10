@@ -1,7 +1,12 @@
 # Forecast AS | LOG SP
 
 ## Versão atual
-- [V73 — integridade e persistência final](analises/atual/Forecast_AS_v73_CANDIDATA_PERSISTENCIA_FINAL.html) — candidata de entrega, com conferência local e recuperação dos filtros.
+- [V74 — entrega consolidada](analises/atual/Forecast_AS_v74_ENTREGA.html) — versão recomendada para aceite operacional, reúne as duas variantes V73.
+- [Homologação V74](analises/validacao/homologacao_v74_entrega.json) — 106 recortes reais exportados, quatro reaberturas isoladas no Chromium.
+- [Roteiro automatizado de aceite local](analises/validacao/aceite_operacional_v74.py) — navegador com as dez bases reais, XLSX e Excel nativo opcional; execução integral ainda pendente.
+
+## Versões anteriores
+- [V73 — integridade e persistência final](analises/atual/Forecast_AS_v73_CANDIDATA_PERSISTENCIA_FINAL.html) — variante anterior, incorporada à V74.
 - [Relatório de validação V73](analises/validacao/homologacao_v73_persistencia_final.json) — 91 testes de seleção com detalhe real, SHA-256 e limitações.
 - [V72 — fechamento gerencial anterior](analises/atual/Forecast_AS_v72_CANDIDATA_FINAL.html) — candidata à homologação final no navegador e no Excel.
 - [Relatório de fechamento V72](analises/validacao/homologacao_v72_fechamento.json)
