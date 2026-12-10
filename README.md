@@ -1,5 +1,13 @@
 # Forecast AS | LOG SP
 
+## V75.1 — candidata após reexecução das dez bases
+- [HTML atualizado](analises/atual/Forecast_AS_v75_1_CANDIDATA.html)
+- [Matriz reexecutada](analises/validacao/forecast_v75_1_matriz_reexecutada.csv)
+- [Fechamento consolidado e limitações](analises/validacao/fechamento_v75_1.json)
+- [Roteiro de aceite operacional](analises/validacao/aceite_operacional_v75_1.py)
+
+Motor executado com as dez bases originais em ambiente JS com DOM simulado; 5.343 combinações, 8.191 seleções de comerciais reconciliadas na matriz, 26.728 avaliações independentes das expressões de decisão Excel/HTML sem divergência e manifesto das dez fontes verificado. A V75.1 não recebeu aceite integral de navegador real e Microsoft Excel nativo. Cubo permanece com divergência no total fixo da própria fonte; Buffer bruto mantém os quatro grupos de situação e validade. V75 continua indicada como versão atual até aceite operacional.
+
 ## Versão atual
 - [V75 — direcional de pedido e matriz de decisão](analises/atual/Forecast_AS_v75_DIRECIONAL_PEDIDO.html) — recomendada para conferência operacional; decisão unificada, carteira vinculada/sem vínculo, histórico e janela promocional.
 - [Homologação final V75 com 10 bases originais](analises/validacao/homologacao_v75_final_10_bases.json) — 5.343 combinações recalculadas, 411 SKUs, zero inconsistência entre status e regra de decisão testada.
