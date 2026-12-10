@@ -1,0 +1,112 @@
+{
+  "actualMatrixRows": 5343,
+  "simulations": 26725,
+  "formulaVsMotorMismatch": 1,
+  "exportedStatusMismatch": 0,
+  "examples": [
+    {
+      "sku": "projeção consolidada da rede",
+      "v": {
+        "d": 1000,
+        "r": 100,
+        "b": 100,
+        "p": 100,
+        "offer": 500,
+        "stock": 400,
+        "valid": true,
+        "confirmed": true,
+        "comPending": 100,
+        "unlinkedPending": 0,
+        "client": true,
+        "redeProject": 600,
+        "redeAvg": 100,
+        "clientAvg": 100,
+        "project": 100
+      },
+      "a": "Subir somente após alinhamento",
+      "b": "Atendimento provável com estoque",
+      "obs": "Confirmar reserva e retirada de estoque | Limite bruto: 500.0 HL | Cenário após carteira: 400.0 HL | Conferir projeção consolidada da rede no HTML"
+    }
+  ],
+  "unitCases": [
+    {
+      "name": "sem histórico",
+      "motor": "Atendimento provável com estoque",
+      "excel": "Atendimento provável com estoque",
+      "match": true
+    },
+    {
+      "name": "histórico acima",
+      "motor": "Subir somente após alinhamento",
+      "excel": "Subir somente após alinhamento",
+      "match": true
+    },
+    {
+      "name": "demanda comprometida",
+      "motor": "Não subir pedido",
+      "excel": "Não subir pedido",
+      "match": true
+    },
+    {
+      "name": "carteira consome oferta",
+      "motor": "Subir somente após alinhamento",
+      "excel": "Subir somente após alinhamento",
+      "match": true
+    },
+    {
+      "name": "reduzir cenário conservador",
+      "motor": "Reduzir pedido",
+      "excel": "Reduzir pedido",
+      "match": true
+    },
+    {
+      "name": "buffer bruto",
+      "motor": "Subir somente após alinhamento",
+      "excel": "Subir somente após alinhamento",
+      "match": true
+    },
+    {
+      "name": "WSNP",
+      "motor": "Atendimento provável com WSNP",
+      "excel": "Atendimento provável com WSNP",
+      "match": true
+    },
+    {
+      "name": "oportunidade",
+      "motor": "Potencial de pedido",
+      "excel": "Potencial de pedido",
+      "match": true
+    },
+    {
+      "name": "sem Mesh",
+      "motor": "Validar antes de subir",
+      "excel": "Validar antes de subir",
+      "match": true
+    },
+    {
+      "name": "projeção consolidada da rede",
+      "motor": "Subir somente após alinhamento",
+      "excel": "Atendimento provável com estoque",
+      "match": false
+    }
+  ],
+  "formulaLengths": [
+    [
+      2056,
+      3027
+    ],
+    [
+      2062,
+      3045
+    ],
+    [
+      2057,
+      3028
+    ],
+    [
+      2063,
+      3046
+    ]
+  ],
+  "scope": "Avaliação independente das fórmulas geradas, sem Microsoft Excel. Matriz real usada como entrada, flags promocionais reconstruídas a partir dos comentários/limites exportados. Projeção consolidada da rede exige HTML."
+}
