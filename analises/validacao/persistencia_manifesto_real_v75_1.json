@@ -1,0 +1,85 @@
+{
+  "scope": "Funções reais sourceSnapshot65 e verifyManifest73 com dez arquivos originais, SHA256 independente validado com vetor abc, serialização e restauração JSON; sem execução DOM real.",
+  "tests": {
+    "tenSources": true,
+    "allHashes": true,
+    "jsonRoundTrip": true,
+    "bytes": 34028798,
+    "missingSource": true,
+    "missingSourceMessage": "Manifesto incompleto: buffer",
+    "duplicateSource": true,
+    "duplicateSourceMessage": "Manifesto de bases inválido ou duplicado: cad",
+    "wrongSize": true,
+    "wrongSizeMessage": "Tamanho divergente: CAD Outubro 26.xlsx",
+    "sameSizeTamper": true,
+    "sameSizeTamperMessage": "Integridade SHA-256 divergente: CAD Outubro 26.xlsx",
+    "shaUnavailableVerification": true,
+    "shaUnavailableVerificationMessage": "SHA-256 indisponível neste navegador: CAD Outubro 26.xlsx",
+    "shaUnavailableSave": true,
+    "shaUnavailableSaveMessage": "SHA-256 indisponível; abra o HTML em navegador compatível para salvar as dez bases.",
+    "saveMissingSource": true,
+    "saveMissingSourceMessage": "Cópia completa exige os arquivos originais: Volume_Pendente_09-12-2026.csv. Reimporte somente as fontes faltantes e gere o Forecast."
+  },
+  "manifest": [
+    {
+      "key": "cad",
+      "name": "CAD Outubro 26.xlsx",
+      "size": 3033811,
+      "sha256": "2283b31ebc461fcc1d84358394f227f425f6eb9b07f944888bc871567384f8e4"
+    },
+    {
+      "key": "o9",
+      "name": "Dinamica O9 total.1.1.xlsx",
+      "size": 7037610,
+      "sha256": "4e74a73fd800235e084e9502eee49ad3f4d49ada8ce805855876d5563c929144"
+    },
+    {
+      "key": "estoque",
+      "name": "Halking.xlsx",
+      "size": 434100,
+      "sha256": "b16b90e83276897c9a3576a8b0fed09cab72657f7f21e098768e2da87ac819a2"
+    },
+    {
+      "key": "malha",
+      "name": "Alocação WSNP.zip.xlsx",
+      "size": 11542792,
+      "sha256": "ba69a0fff7858c3c7258a17f991d4a22af52c89fa89a5f1388b669866c48ce94"
+    },
+    {
+      "key": "producao",
+      "name": "Produção 07.12.xlsx",
+      "size": 794838,
+      "sha256": "8e74596f4661dbf3b636107c5f60c75868a9cb370c43eac0140817869b001ef6"
+    },
+    {
+      "key": "promocoes",
+      "name": "APOIO - Calendário.xlsx",
+      "size": 36332,
+      "sha256": "f9a21180eb079082f91cebe3a33a5435f7cfa6103dda6d2417c224d4db2ba20c"
+    },
+    {
+      "key": "weekly",
+      "name": "2026.12.9_08.49 ExportReportMeshPlanning.csv",
+      "size": 528387,
+      "sha256": "3f47478642a469756f3c355051be134e6bde4834d11f2b29518530d1ef989d1a"
+    },
+    {
+      "key": "fui",
+      "name": "FUI AS.xlsx",
+      "size": 2299700,
+      "sha256": "4f2ecb014386b99cd3a80217f2770fbc93026e6226119e68ff7dae8cc7c25134"
+    },
+    {
+      "key": "cubo",
+      "name": "Cubo Hl.xlsx",
+      "size": 1223061,
+      "sha256": "9ccf9ec9f2cce0d20e0c593a4fc8e794a9f826553feaf54f48ce8e7af7dcd2fd"
+    },
+    {
+      "key": "buffer",
+      "name": "Volume_Pendente_09-12-2026.csv",
+      "size": 7098167,
+      "sha256": "d4586cf53d2c0535644add3ec075f75a9318ece03ded094dd70a37f39e9b3fc9"
+    }
+  ]
+}
