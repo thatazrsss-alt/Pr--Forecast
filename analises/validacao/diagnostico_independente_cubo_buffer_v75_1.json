@@ -20,7 +20,6 @@
     "date": "C",
     "count": 45210,
     "sum": 6931506.782940274,
-    "allNumeric": 14925230.92492267,
     "grouped": {
       "2026-01": {
         "count": 4938,
@@ -108,7 +107,8 @@
     "negative": 111,
     "negHL": -11662.621149999999,
     "byClient": 6931506.782939989,
-    "byRede": 6931506.782939997
+    "byRede": 6931506.782939997,
+    "differenceHL": -1062217.359042121
   },
   "buffer": {
     "sha": "1ce2622d02d64171f1886c4ff1629730bf78a9a7",
@@ -146,35 +146,8 @@
       "QUALIFICADO CHECK"
     ],
     "rows": 19225,
-    "hl": 1727868.8919079835,
-    "groups": {
-      "Pendente Ok | Validade Ok": {
-        "count": 15382,
-        "hl": 641309.6919699877
-      },
-      "Pendente Ok | Validade Nok": {
-        "count": 321,
-        "hl": 7822.932590000002
-      },
-      "Erro | Validade Ok": {
-        "count": 3470,
-        "hl": 212025.41014399903
-      },
-      "Erro | Validade Nok": {
-        "count": 51,
-        "hl": 2776.4112499999997
-      },
-      "vazio | vazio": {
-        "count": 1,
-        "hl": 863934.445954
-      }
-    },
     "invalid": 0,
     "periods": [
-      [
-        "vazio",
-        863934.445954
-      ],
       [
         "02/12/2026",
         192572.13576000035
@@ -214,10 +187,6 @@
     ],
     "expiry": [
       [
-        "vazio",
-        863934.445954
-      ],
-      [
         "01/02/2027",
         171941.73015000034
       ],
@@ -254,6 +223,28 @@
         21297.059999999998
       ]
     ],
-    "total": []
+    "totalizerHL": 863934.445954,
+    "detailHL": 863934.4459539835,
+    "differenceHL": -1.6530975699424744e-8,
+    "detailRows": 19224,
+    "detailGroups": {
+      "Pendente Ok | Validade Ok": {
+        "count": 15382,
+        "hl": 641309.6919699877
+      },
+      "Pendente Ok | Validade Nok": {
+        "count": 321,
+        "hl": 7822.932590000002
+      },
+      "Erro | Validade Ok": {
+        "count": 3470,
+        "hl": 212025.41014399903
+      },
+      "Erro | Validade Nok": {
+        "count": 51,
+        "hl": 2776.4112499999997
+      }
+    },
+    "scopeNote": "Linha sem chaves e sem status contém o total gravado, não somar ao detalhe. 4 grupos de status preservados no cenário bruto; não houve autorização para excluir Erro ou Validade Nok."
   }
 }
