@@ -1,0 +1,931 @@
+{
+  "version": "v61",
+  "recognition": [
+    {
+      "name": "CAD Outubro 26.xlsx",
+      "key": "cad",
+      "found": [
+        [
+          "cad",
+          "CAD",
+          1,
+          null
+        ]
+      ]
+    },
+    {
+      "name": "Dinamica O9 total.1.1.xlsx",
+      "key": "o9",
+      "found": [
+        [
+          "o9_total",
+          "Demanda total",
+          5,
+          "2026-12"
+        ],
+        [
+          "o9_realizado",
+          "Demanda realizada",
+          5,
+          "2026-12"
+        ]
+      ]
+    },
+    {
+      "name": "Halking.xlsx",
+      "key": "estoque",
+      "found": [
+        [
+          "estoque",
+          "Export",
+          1,
+          null
+        ]
+      ]
+    },
+    {
+      "name": "Alocação WSNP.zip.xlsx",
+      "key": "malha",
+      "found": [
+        [
+          "malha",
+          "Alocação WSNP",
+          1,
+          null
+        ]
+      ]
+    },
+    {
+      "name": "Produção 07.12.xlsx",
+      "key": "producao",
+      "found": [
+        [
+          "producao",
+          "Planilha1",
+          1,
+          null
+        ]
+      ]
+    },
+    {
+      "name": "APOIO - Calendário.xlsx",
+      "key": "promocoes",
+      "found": [
+        [
+          "promocoes",
+          "Cerveja",
+          4,
+          null
+        ]
+      ]
+    },
+    {
+      "name": "2026.12.9_08.49 ExportReportMeshPlanning.csv",
+      "key": "weekly",
+      "entries": 7095
+    },
+    {
+      "name": "FUI AS.xlsx",
+      "key": "fui",
+      "diag": {
+        "rows": 1409,
+        "conflicts": 0,
+        "header": 1,
+        "columns": {
+          "short": "EG sem Digito",
+          "name": "Nome Fantasia",
+          "com": "Cód. Operação",
+          "comName": "CDD",
+          "rede": "Nome_Rede_Acomp",
+          "bandeira": "Bandeira Rede",
+          "status": "Status EG",
+          "central": "Central de Entrega",
+          "region": "Região",
+          "gn": "Nome_Completo_GN",
+          "gnShort": "Nome_GN",
+          "eg": "Cod Loja"
+        }
+      }
+    },
+    {
+      "name": "Cubo Hl.xlsx",
+      "key": "cubo",
+      "diag": {
+        "valid": 45149,
+        "invalid": 62,
+        "invalidHL": 5058.027520000002,
+        "duplicates": 0,
+        "source": "Cubo Hl.xlsx",
+        "sheet": "Export",
+        "header": 1,
+        "columns": {
+          "eg": "cod_eg_do_cliente",
+          "sku": "cod_eg",
+          "date": "data",
+          "hl": "qtd_hl",
+          "name": "nome_fantasia_cliente",
+          "product": "desc_produto_completa",
+          "rede": "cod_rede_pdv"
+        }
+      }
+    },
+    {
+      "name": "Volume_Pendente_09-12-2026.csv",
+      "key": "buffer",
+      "diag": {
+        "valid": 19223,
+        "invalid": 2,
+        "invalidHL": 863934.445954,
+        "duplicates": 42,
+        "source": "Volume_Pendente_09-12-2026.csv",
+        "sheet": "CSV",
+        "header": 1,
+        "columns": {
+          "eg": "CÓD LOJA",
+          "sku": "COD_PROD",
+          "hl": "VOL HL",
+          "name": "LOJA",
+          "product": "NOME_PROD",
+          "rede": "REDE_ACOMP",
+          "capture": "DATA CAPTURA",
+          "expiry": "DATA VALIDADE",
+          "kam": "NOME_KAM",
+          "order": "Nº PEDIDO",
+          "validity": "VALIDADE OK",
+          "pendingStatus": "PENDENTE / ERRO"
+        }
+      }
+    }
+  ],
+  "importMsg": "Integrado: cad 9347 · o9_total 273 · o9_realizado 285 · estoque 11378 · malha 1368 · producao 2906 · promocoes 200 · demanda_semanal 0 | O9 sem demanda semanal residual reconhecida: comparação semanal fica em branco. | Comerciais com malha: 11/13. Sem malha: 402 - COM CDD SAO PAU, 675 - COMCDD PRAIAGRD",
+  "comparisons": 42,
+  "fieldsPerComparison": 12,
+  "mismatches": [
+    {
+      "com": "635",
+      "eg": "2535",
+      "k": "stockRegional",
+      "independent": 666.31,
+      "engine": 666.9158007788659
+    },
+    {
+      "com": "635",
+      "eg": "89193",
+      "k": "stockRegional",
+      "independent": 5509.32,
+      "engine": 5534.572229879371
+    },
+    {
+      "com": "635",
+      "eg": "90811",
+      "k": "stockRegional",
+      "independent": 7067.35,
+      "engine": 7081.372963912152
+    },
+    {
+      "com": "635",
+      "eg": "181529",
+      "k": "stockRegional",
+      "independent": 9273.28,
+      "engine": 10359.73760265341
+    },
+    {
+      "com": "635",
+      "eg": "211193",
+      "k": "stockRegional",
+      "independent": 1230.35,
+      "engine": 1242.3440409813277
+    },
+    {
+      "com": "635",
+      "eg": "340273",
+      "k": "stockRegional",
+      "independent": 7767.94,
+      "engine": 16946.845126712637
+    },
+    {
+      "com": "635",
+      "eg": "343202",
+      "k": "stockRegional",
+      "independent": 3494.29,
+      "engine": 4883.194233187798
+    },
+    {
+      "com": "476",
+      "eg": "2535",
+      "k": "stockRegional",
+      "independent": 666.31,
+      "engine": 666.9158007788659
+    },
+    {
+      "com": "476",
+      "eg": "89193",
+      "k": "stockRegional",
+      "independent": 5509.32,
+      "engine": 5534.572229879371
+    },
+    {
+      "com": "476",
+      "eg": "90811",
+      "k": "stockRegional",
+      "independent": 7067.35,
+      "engine": 7081.372963912152
+    },
+    {
+      "com": "476",
+      "eg": "181529",
+      "k": "stockRegional",
+      "independent": 9273.28,
+      "engine": 10359.73760265341
+    },
+    {
+      "com": "476",
+      "eg": "211193",
+      "k": "stockRegional",
+      "independent": 1230.35,
+      "engine": 1242.3440409813277
+    },
+    {
+      "com": "476",
+      "eg": "340273",
+      "k": "stockRegional",
+      "independent": 7767.94,
+      "engine": 16946.845126712637
+    },
+    {
+      "com": "476",
+      "eg": "343202",
+      "k": "stockRegional",
+      "independent": 3494.29,
+      "engine": 4883.194233187798
+    },
+    {
+      "com": "109",
+      "eg": "2535",
+      "k": "stockRegional",
+      "independent": 666.31,
+      "engine": 666.9158007788659
+    },
+    {
+      "com": "109",
+      "eg": "89193",
+      "k": "stockRegional",
+      "independent": 5509.32,
+      "engine": 5534.572229879371
+    },
+    {
+      "com": "109",
+      "eg": "90811",
+      "k": "stockRegional",
+      "independent": 7067.35,
+      "engine": 7081.372963912152
+    },
+    {
+      "com": "109",
+      "eg": "181529",
+      "k": "stockRegional",
+      "independent": 9273.28,
+      "engine": 10359.73760265341
+    },
+    {
+      "com": "109",
+      "eg": "211193",
+      "k": "stockRegional",
+      "independent": 1230.35,
+      "engine": 1242.3440409813277
+    },
+    {
+      "com": "109",
+      "eg": "340273",
+      "k": "stockRegional",
+      "independent": 7767.94,
+      "engine": 16946.84512671264
+    },
+    {
+      "com": "109",
+      "eg": "343202",
+      "k": "stockRegional",
+      "independent": 3494.29,
+      "engine": 4883.194233187798
+    }
+  ],
+  "checks": [
+    {
+      "volume": 0,
+      "cap": 78.50600000000031,
+      "headroom": 78.50600000000031,
+      "opportunity": true,
+      "opportunityHL": 78.50600000000031,
+      "status": "Potencial de inclusão · Buffer bruto",
+      "pass": true
+    },
+    {
+      "volume": 60,
+      "cap": 78.50600000000031,
+      "headroom": 18.506000000000313,
+      "opportunity": true,
+      "opportunityHL": 18.506000000000313,
+      "status": "Potencial de aumento · Buffer bruto",
+      "pass": true
+    },
+    {
+      "volume": 78.506,
+      "cap": 78.50600000000031,
+      "headroom": 3.126388037344441e-13,
+      "opportunity": false,
+      "opportunityHL": 0,
+      "status": "OK rede",
+      "pass": true
+    },
+    {
+      "volume": 100,
+      "cap": 78.50600000000031,
+      "headroom": 0,
+      "opportunity": false,
+      "opportunityHL": 0,
+      "status": "Negociar volume · acima do saldo após pendente",
+      "pass": true
+    }
+  ],
+  "rows": [
+    {
+      "com": "635",
+      "eg": "2535",
+      "dem": 6.42,
+      "realRaw": -6,
+      "real": 0,
+      "pend": 0,
+      "free": 6.42,
+      "stock": 666.9158007788659,
+      "offer": 0,
+      "cap": 0,
+      "headroom": 0,
+      "status": "Estoque SP sem malha"
+    },
+    {
+      "com": "635",
+      "eg": "3475",
+      "pend": 4.8,
+      "free": null,
+      "stock": 0,
+      "offer": 0,
+      "cap": 0,
+      "headroom": 0,
+      "status": "SKU sem demanda"
+    },
+    {
+      "com": "635",
+      "eg": "3715",
+      "dem": 46.26,
+      "realRaw": 16.03,
+      "real": 16.03,
+      "pend": 55.29480000000001,
+      "free": -25.064800000000012,
+      "stock": 2558.5385201778804,
+      "offer": 2001.801,
+      "cap": 0,
+      "headroom": 0,
+      "status": "Demanda comprometida no cenário bruto"
+    },
+    {
+      "com": "635",
+      "eg": "89193",
+      "dem": 3824.36,
+      "realRaw": -60.849999999999994,
+      "real": 0,
+      "pend": 1821.3120000000008,
+      "free": 2003.0479999999993,
+      "stock": 5534.572229879371,
+      "offer": 3002.958750344764,
+      "cap": 2003.0479999999993,
+      "headroom": 2003.0479999999993,
+      "status": "Potencial de inclusão · Buffer bruto"
+    },
+    {
+      "com": "635",
+      "eg": "90811",
+      "dem": 1350.7000000000003,
+      "realRaw": -7.980000000000024,
+      "real": 0,
+      "pend": 1414.3920000000003,
+      "free": -63.69200000000001,
+      "stock": 7081.372963912152,
+      "offer": 6027.205999999986,
+      "cap": 0,
+      "headroom": 0,
+      "status": "Demanda comprometida no cenário bruto"
+    },
+    {
+      "com": "635",
+      "eg": "111906",
+      "dem": 3059.8700000000003,
+      "realRaw": -159.12000000000003,
+      "real": 0,
+      "pend": 1004.0400000000008,
+      "free": 2055.8299999999995,
+      "stock": 4872.511233869019,
+      "offer": 3294.9678,
+      "cap": 2055.8299999999995,
+      "headroom": 2055.8299999999995,
+      "status": "Potencial de inclusão · Buffer bruto"
+    },
+    {
+      "com": "635",
+      "eg": "177576",
+      "dem": 241.56000000000003,
+      "realRaw": -12.99,
+      "real": 0,
+      "pend": 180.97199999999987,
+      "free": 60.588000000000164,
+      "stock": 3158.305700688172,
+      "offer": 1343.4632000000001,
+      "cap": 60.588000000000164,
+      "headroom": 60.588000000000164,
+      "status": "Potencial de inclusão · Buffer bruto"
+    },
+    {
+      "com": "635",
+      "eg": "181529",
+      "dem": 9878.890000000001,
+      "realRaw": -119.86000000000004,
+      "real": 0,
+      "pend": 3824.351999999998,
+      "free": 6054.538000000003,
+      "stock": 10359.73760265341,
+      "offer": 4305.103000000001,
+      "cap": 4305.103000000001,
+      "headroom": 4305.103000000001,
+      "status": "Potencial de inclusão · Buffer bruto"
+    },
+    {
+      "com": "635",
+      "eg": "188565",
+      "dem": 38552.29,
+      "realRaw": 1689.05,
+      "real": 1689.05,
+      "pend": 8994.0957,
+      "free": 27869.1443,
+      "stock": 32660.262387610095,
+      "offer": 14297.126649999998,
+      "cap": 11573.146649999999,
+      "headroom": 11573.146649999999,
+      "status": "Potencial de inclusão · Buffer bruto"
+    },
+    {
+      "com": "635",
+      "eg": "211193",
+      "dem": 505.38,
+      "realRaw": -0.41000000000000003,
+      "real": 0,
+      "pend": 220.14959999999994,
+      "free": 285.23040000000003,
+      "stock": 1242.3440409813277,
+      "offer": 953.1496235484396,
+      "cap": 285.23040000000003,
+      "headroom": 285.23040000000003,
+      "status": "Potencial de inclusão · Buffer bruto"
+    },
+    {
+      "com": "635",
+      "eg": "340273",
+      "dem": 4495.63,
+      "realRaw": -239.45,
+      "real": 0,
+      "pend": 1947.2459999999999,
+      "free": 2548.384,
+      "stock": 16946.845126712637,
+      "offer": 7513.841975867963,
+      "cap": 2548.384,
+      "headroom": 2548.384,
+      "status": "Potencial de inclusão · Buffer bruto"
+    },
+    {
+      "com": "635",
+      "eg": "343202",
+      "dem": 1826.0300000000004,
+      "realRaw": -61.239999999999995,
+      "real": 0,
+      "pend": 735.8819999999998,
+      "free": 1090.1480000000006,
+      "stock": 4883.194233187798,
+      "offer": 3242.9727164414066,
+      "cap": 1090.1480000000006,
+      "headroom": 1090.1480000000006,
+      "status": "Potencial de inclusão · Buffer bruto"
+    },
+    {
+      "com": "635",
+      "eg": "346080",
+      "dem": 4007.77,
+      "realRaw": 587.24,
+      "real": 587.24,
+      "pend": 3342.0239999999994,
+      "free": 78.50600000000031,
+      "stock": 9099.429355288332,
+      "offer": 606.0250000000001,
+      "cap": 78.50600000000031,
+      "headroom": 78.50600000000031,
+      "status": "Potencial de inclusão · Buffer bruto"
+    },
+    {
+      "com": "635",
+      "eg": "353193",
+      "dem": 170.13,
+      "realRaw": -19.36,
+      "real": 0,
+      "pend": 65.18400000000007,
+      "free": 104.94599999999993,
+      "stock": 2408.954228152659,
+      "offer": 0,
+      "cap": 0,
+      "headroom": 0,
+      "status": "Estoque SP sem malha"
+    },
+    {
+      "com": "476",
+      "eg": "2535",
+      "dem": 6.42,
+      "realRaw": -6,
+      "real": 0,
+      "pend": 0,
+      "free": 6.42,
+      "stock": 666.9158007788659,
+      "offer": 0,
+      "cap": 0,
+      "headroom": 0,
+      "status": "Estoque SP sem malha"
+    },
+    {
+      "com": "476",
+      "eg": "3475",
+      "pend": 4.8,
+      "free": null,
+      "stock": 0,
+      "offer": 0,
+      "cap": 0,
+      "headroom": 0,
+      "status": "SKU sem demanda"
+    },
+    {
+      "com": "476",
+      "eg": "3715",
+      "dem": 46.26,
+      "realRaw": 16.03,
+      "real": 16.03,
+      "pend": 55.29480000000001,
+      "free": -25.064800000000012,
+      "stock": 2558.5385201778804,
+      "offer": 2004.4452999999999,
+      "cap": 0,
+      "headroom": 0,
+      "status": "Demanda comprometida no cenário bruto"
+    },
+    {
+      "com": "476",
+      "eg": "89193",
+      "dem": 3824.36,
+      "realRaw": -60.849999999999994,
+      "real": 0,
+      "pend": 1821.3120000000008,
+      "free": 2003.0479999999993,
+      "stock": 5534.572229879371,
+      "offer": 2881.901750344764,
+      "cap": 2003.0479999999993,
+      "headroom": 2003.0479999999993,
+      "status": "Potencial de inclusão · Buffer bruto"
+    },
+    {
+      "com": "476",
+      "eg": "90811",
+      "dem": 1350.7000000000003,
+      "realRaw": -7.980000000000024,
+      "real": 0,
+      "pend": 1414.3920000000003,
+      "free": -63.69200000000001,
+      "stock": 7081.372963912152,
+      "offer": 5966.097799999985,
+      "cap": 0,
+      "headroom": 0,
+      "status": "Demanda comprometida no cenário bruto"
+    },
+    {
+      "com": "476",
+      "eg": "111906",
+      "dem": 3059.8700000000003,
+      "realRaw": -159.12000000000003,
+      "real": 0,
+      "pend": 1004.0400000000008,
+      "free": 2055.8299999999995,
+      "stock": 4872.511233869019,
+      "offer": 3275.6189999999997,
+      "cap": 2055.8299999999995,
+      "headroom": 2055.8299999999995,
+      "status": "Potencial de inclusão · Buffer bruto"
+    },
+    {
+      "com": "476",
+      "eg": "177576",
+      "dem": 241.56000000000003,
+      "realRaw": -12.99,
+      "real": 0,
+      "pend": 180.97199999999987,
+      "free": 60.588000000000164,
+      "stock": 3158.305700688172,
+      "offer": 1323.0333000000003,
+      "cap": 60.588000000000164,
+      "headroom": 60.588000000000164,
+      "status": "Potencial de inclusão · Buffer bruto"
+    },
+    {
+      "com": "476",
+      "eg": "181529",
+      "dem": 9878.890000000001,
+      "realRaw": -119.86000000000004,
+      "real": 0,
+      "pend": 3824.351999999998,
+      "free": 6054.538000000003,
+      "stock": 10359.73760265341,
+      "offer": 3630.2350000000006,
+      "cap": 3630.2350000000006,
+      "headroom": 3630.2350000000006,
+      "status": "Potencial de inclusão · Buffer bruto"
+    },
+    {
+      "com": "476",
+      "eg": "188565",
+      "dem": 38552.29,
+      "realRaw": 1689.05,
+      "real": 1689.05,
+      "pend": 8994.0957,
+      "free": 27869.1443,
+      "stock": 32660.262387610095,
+      "offer": 24895.726649999997,
+      "cap": 11573.146649999999,
+      "headroom": 11573.146649999999,
+      "status": "Potencial de inclusão · Buffer bruto"
+    },
+    {
+      "com": "476",
+      "eg": "211193",
+      "dem": 505.38,
+      "realRaw": -0.41000000000000003,
+      "real": 0,
+      "pend": 220.14959999999994,
+      "free": 285.23040000000003,
+      "stock": 1242.3440409813277,
+      "offer": 947.0794235484396,
+      "cap": 285.23040000000003,
+      "headroom": 285.23040000000003,
+      "status": "Potencial de inclusão · Buffer bruto"
+    },
+    {
+      "com": "476",
+      "eg": "340273",
+      "dem": 4495.63,
+      "realRaw": -239.45,
+      "real": 0,
+      "pend": 1947.2459999999999,
+      "free": 2548.384,
+      "stock": 16946.845126712637,
+      "offer": 8062.947675867963,
+      "cap": 2548.384,
+      "headroom": 2548.384,
+      "status": "Potencial de inclusão · Buffer bruto"
+    },
+    {
+      "com": "476",
+      "eg": "343202",
+      "dem": 1826.0300000000004,
+      "realRaw": -61.239999999999995,
+      "real": 0,
+      "pend": 735.8819999999998,
+      "free": 1090.1480000000006,
+      "stock": 4883.194233187798,
+      "offer": 3431.3720164414062,
+      "cap": 1090.1480000000006,
+      "headroom": 1090.1480000000006,
+      "status": "Potencial de inclusão · Buffer bruto"
+    },
+    {
+      "com": "476",
+      "eg": "346080",
+      "dem": 4007.77,
+      "realRaw": 587.24,
+      "real": 587.24,
+      "pend": 3342.0239999999994,
+      "free": 78.50600000000031,
+      "stock": 9099.429355288332,
+      "offer": 292.1746,
+      "cap": 78.50600000000031,
+      "headroom": 78.50600000000031,
+      "status": "Potencial de inclusão · Buffer bruto"
+    },
+    {
+      "com": "476",
+      "eg": "353193",
+      "dem": 170.13,
+      "realRaw": -19.36,
+      "real": 0,
+      "pend": 65.18400000000007,
+      "free": 104.94599999999993,
+      "stock": 2408.954228152659,
+      "offer": 372.6851,
+      "cap": 104.94599999999993,
+      "headroom": 104.94599999999993,
+      "status": "Potencial de inclusão · Buffer bruto"
+    },
+    {
+      "com": "109",
+      "eg": "2535",
+      "dem": 6.42,
+      "realRaw": -6,
+      "real": 0,
+      "pend": 0,
+      "free": 6.42,
+      "stock": 666.9158007788659,
+      "offer": 0,
+      "cap": 0,
+      "headroom": 0,
+      "status": "Estoque SP sem malha"
+    },
+    {
+      "com": "109",
+      "eg": "3475",
+      "pend": 4.8,
+      "free": null,
+      "stock": 0,
+      "offer": 0,
+      "cap": 0,
+      "headroom": 0,
+      "status": "SKU sem demanda"
+    },
+    {
+      "com": "109",
+      "eg": "3715",
+      "dem": 46.26,
+      "realRaw": 16.03,
+      "real": 16.03,
+      "pend": 55.29480000000001,
+      "free": -25.064800000000012,
+      "stock": 2558.5385201778804,
+      "offer": 0,
+      "cap": 0,
+      "headroom": 0,
+      "status": "Estoque SP sem malha"
+    },
+    {
+      "com": "109",
+      "eg": "89193",
+      "dem": 3824.36,
+      "realRaw": -60.849999999999994,
+      "real": 0,
+      "pend": 1821.3120000000008,
+      "free": 2003.0479999999993,
+      "stock": 5534.572229879371,
+      "offer": 2612.698250344764,
+      "cap": 2003.0479999999993,
+      "headroom": 2003.0479999999993,
+      "status": "Potencial de inclusão · Buffer bruto"
+    },
+    {
+      "com": "109",
+      "eg": "90811",
+      "dem": 1350.7000000000003,
+      "realRaw": -7.980000000000024,
+      "real": 0,
+      "pend": 1414.3920000000003,
+      "free": -63.69200000000001,
+      "stock": 7081.372963912152,
+      "offer": 5904.583799999985,
+      "cap": 0,
+      "headroom": 0,
+      "status": "Demanda comprometida no cenário bruto"
+    },
+    {
+      "com": "109",
+      "eg": "111906",
+      "dem": 3059.8700000000003,
+      "realRaw": -159.12000000000003,
+      "real": 0,
+      "pend": 1004.0400000000008,
+      "free": 2055.8299999999995,
+      "stock": 4872.511233869019,
+      "offer": 0,
+      "cap": 0,
+      "headroom": 0,
+      "status": "Estoque SP sem malha"
+    },
+    {
+      "com": "109",
+      "eg": "177576",
+      "dem": 241.56000000000003,
+      "realRaw": -12.99,
+      "real": 0,
+      "pend": 180.97199999999987,
+      "free": 60.588000000000164,
+      "stock": 3158.305700688172,
+      "offer": 1308.3960000000002,
+      "cap": 60.588000000000164,
+      "headroom": 60.588000000000164,
+      "status": "Potencial de inclusão · Buffer bruto"
+    },
+    {
+      "com": "109",
+      "eg": "181529",
+      "dem": 9878.890000000001,
+      "realRaw": -119.86000000000004,
+      "real": 0,
+      "pend": 3824.351999999998,
+      "free": 6054.538000000003,
+      "stock": 10359.73760265341,
+      "offer": 3168.6868000000004,
+      "cap": 3168.6868000000004,
+      "headroom": 3168.6868000000004,
+      "status": "Potencial de inclusão · Buffer bruto"
+    },
+    {
+      "com": "109",
+      "eg": "188565",
+      "dem": 38552.29,
+      "realRaw": 1689.05,
+      "real": 1689.05,
+      "pend": 8994.0957,
+      "free": 27869.1443,
+      "stock": 32660.26238761009,
+      "offer": 0,
+      "cap": 0,
+      "headroom": 0,
+      "status": "Estoque SP sem malha"
+    },
+    {
+      "com": "109",
+      "eg": "211193",
+      "dem": 505.38,
+      "realRaw": -0.41000000000000003,
+      "real": 0,
+      "pend": 220.14959999999994,
+      "free": 285.23040000000003,
+      "stock": 1242.3440409813277,
+      "offer": 0,
+      "cap": 0,
+      "headroom": 0,
+      "status": "Estoque SP sem malha"
+    },
+    {
+      "com": "109",
+      "eg": "340273",
+      "dem": 4495.63,
+      "realRaw": -239.45,
+      "real": 0,
+      "pend": 1947.2459999999999,
+      "free": 2548.384,
+      "stock": 16946.84512671264,
+      "offer": 0,
+      "cap": 0,
+      "headroom": 0,
+      "status": "Estoque SP sem malha"
+    },
+    {
+      "com": "109",
+      "eg": "343202",
+      "dem": 1826.0300000000004,
+      "realRaw": -61.239999999999995,
+      "real": 0,
+      "pend": 735.8819999999998,
+      "free": 1090.1480000000006,
+      "stock": 4883.194233187798,
+      "offer": 0,
+      "cap": 0,
+      "headroom": 0,
+      "status": "Estoque SP sem malha"
+    },
+    {
+      "com": "109",
+      "eg": "346080",
+      "dem": 4007.77,
+      "realRaw": 587.24,
+      "real": 587.24,
+      "pend": 3342.0239999999994,
+      "free": 78.50600000000031,
+      "stock": 9099.429355288332,
+      "offer": 5274.785357455079,
+      "cap": 78.50600000000031,
+      "headroom": 78.50600000000031,
+      "status": "Potencial de inclusão · Buffer bruto"
+    },
+    {
+      "com": "109",
+      "eg": "353193",
+      "dem": 170.13,
+      "realRaw": -19.36,
+      "real": 0,
+      "pend": 65.18400000000007,
+      "free": 104.94599999999993,
+      "stock": 2408.954228152659,
+      "offer": 0,
+      "cap": 0,
+      "headroom": 0,
+      "status": "Estoque SP sem malha"
+    }
+  ]
+}
