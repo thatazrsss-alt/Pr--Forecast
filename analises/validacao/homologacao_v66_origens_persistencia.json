@@ -1,0 +1,1260 @@
+{
+  "version": "v66",
+  "scope": "Leitura independente das 10 fontes originais; funções reais de origem/estoque/WSNP e XML de duas abas executadas com dataset normalizado independentemente. Não é execução integral do DOM/browser ou buildExcel.",
+  "inventory": [
+    {
+      "role": "cad",
+      "name": "CAD Outubro 26.xlsx",
+      "bytes": 3033811,
+      "sha": "8550afa132c5827e4b72056a753a8a5c6658816e",
+      "rows": 9762,
+      "sheets": {
+        "CAD": 9762
+      }
+    },
+    {
+      "role": "o9",
+      "name": "Dinamica O9 total.1.1.xlsx",
+      "bytes": 7037610,
+      "sha": "814f1aebfb980b187d4970a760c23763aa67fb39",
+      "rows": 566,
+      "sheets": {
+        "Demanda total": 277,
+        "Demanda realizada": 289
+      }
+    },
+    {
+      "role": "estoque",
+      "name": "Halking.xlsx",
+      "bytes": 434100,
+      "sha": "6a3b52af62beb9c80082529e149575762e6d5dfb",
+      "rows": 11382,
+      "sheets": {
+        "Export": 11382
+      }
+    },
+    {
+      "role": "malha",
+      "name": "Alocação WSNP.zip.xlsx",
+      "bytes": 11542792,
+      "sha": "ba07ccceb342943a72931149f2958f2a417432cd",
+      "rows": 117866,
+      "sheets": {
+        "Alocação WSNP": 117866
+      }
+    },
+    {
+      "role": "producao",
+      "name": "Produção 07.12.xlsx",
+      "bytes": 794838,
+      "sha": "d07ef2a6b2260a9b2a9b114f4ec39334e44dd4b2",
+      "rows": 4287,
+      "sheets": {
+        "Planilha1": 4287
+      }
+    },
+    {
+      "role": "promocoes",
+      "name": "APOIO - Calendário.xlsx",
+      "bytes": 36332,
+      "sha": "2a738a722ef89b29103d74c9997f1de084638f9e",
+      "rows": 514,
+      "sheets": {
+        "Cerveja": 373,
+        "NAB": 102,
+        "C&C": 39
+      }
+    },
+    {
+      "role": "weekly",
+      "name": "2026.12.9_08.49 ExportReportMeshPlanning.csv",
+      "bytes": 528387,
+      "sha": "e12720dd7f7fddb39b1916daa6b28815e8183088",
+      "rows": 7097,
+      "sheets": {}
+    },
+    {
+      "role": "fui",
+      "name": "FUI AS.xlsx",
+      "bytes": 2299700,
+      "sha": "11f0ec09687726901f51ea023ca6002cf4543e08",
+      "rows": 1410,
+      "sheets": {
+        "Planilha1": 1410
+      }
+    },
+    {
+      "role": "cubo",
+      "name": "Cubo Hl.xlsx",
+      "bytes": 1223061,
+      "sha": "adc7a5bd2952b6e18ad9677e918056ab47aed6b4",
+      "rows": 45214,
+      "sheets": {
+        "Export": 45214
+      }
+    },
+    {
+      "role": "buffer",
+      "name": "Volume_Pendente_09-12-2026.csv",
+      "bytes": 7098167,
+      "sha": "1ce2622d02d64171f1886c4ff1629730bf78a9a7",
+      "rows": 19226,
+      "sheets": {}
+    }
+  ],
+  "counts": {
+    "cad": 9347,
+    "stock": 10884,
+    "production": 2906,
+    "wsnpRows": 4013,
+    "mesh": 1368,
+    "meshDates": [
+      "2026-12-07"
+    ],
+    "meshAudit": {
+      "file": "2026.12.9_08.49 ExportReportMeshPlanning.csv",
+      "namespace": "S4",
+      "version": 49,
+      "read": 7095,
+      "errors": [],
+      "unmapped": [
+        "031",
+        "032",
+        "033",
+        "037",
+        "040",
+        "044",
+        "057",
+        "059",
+        "094",
+        "096",
+        "101",
+        "117",
+        "133",
+        "158",
+        "187",
+        "211",
+        "213",
+        "293",
+        "323",
+        "331",
+        "349",
+        "369",
+        "406",
+        "408",
+        "416",
+        "425",
+        "573",
+        "600",
+        "639",
+        "660",
+        "664",
+        "672",
+        "674",
+        "694",
+        "730",
+        "740",
+        "833",
+        "841",
+        "852",
+        "860",
+        "870",
+        "872",
+        "875",
+        "907",
+        "925",
+        "927",
+        "929",
+        "988"
+      ],
+      "outside": 0,
+      "accepted": 1844,
+      "keys": 1368,
+      "excluded": 5251,
+      "sem_depara": 0,
+      "ambiguos": 0,
+      "somente_sap": 0,
+      "invalidos": 0,
+      "examples": [
+        {
+          "malha": "62911000001",
+          "codigo_original": "25263",
+          "comercial": "674",
+          "origem": "BRC4",
+          "motivo": "Comercial não reconhecido"
+        },
+        {
+          "malha": "62911000160",
+          "codigo_original": "88211",
+          "comercial": "187",
+          "origem": "BRC4",
+          "motivo": "Comercial não reconhecido"
+        },
+        {
+          "malha": "62911000169",
+          "codigo_original": "25286",
+          "comercial": "369",
+          "origem": "BR06",
+          "motivo": "Comercial não reconhecido"
+        },
+        {
+          "malha": "62911000209",
+          "codigo_original": "43614",
+          "comercial": "094",
+          "origem": "BRC4",
+          "motivo": "Comercial não reconhecido"
+        },
+        {
+          "malha": "62911000284",
+          "codigo_original": "25396",
+          "comercial": "033",
+          "origem": "BR18",
+          "motivo": "Comercial não reconhecido"
+        },
+        {
+          "malha": "62911000293",
+          "codigo_original": "26052",
+          "comercial": "057",
+          "origem": "BR24",
+          "motivo": "Comercial não reconhecido"
+        },
+        {
+          "malha": "62911000656",
+          "codigo_original": "25122",
+          "comercial": "057",
+          "origem": "BR20",
+          "motivo": "Comercial não reconhecido"
+        },
+        {
+          "malha": "62911000716",
+          "codigo_original": "43505",
+          "comercial": "664",
+          "origem": "BR27",
+          "motivo": "Comercial não reconhecido"
+        },
+        {
+          "malha": "62911000725",
+          "codigo_original": "25497",
+          "comercial": "057",
+          "origem": "BR24",
+          "motivo": "Comercial não reconhecido"
+        },
+        {
+          "malha": "62911000744",
+          "codigo_original": "26257",
+          "comercial": "033",
+          "origem": "BR18",
+          "motivo": "Comercial não reconhecido"
+        },
+        {
+          "malha": "62911000764",
+          "codigo_original": "25176",
+          "comercial": "927",
+          "origem": "BR14",
+          "motivo": "Comercial não reconhecido"
+        },
+        {
+          "malha": "62911002025",
+          "codigo_original": "25141",
+          "comercial": "872",
+          "origem": "BR26",
+          "motivo": "Comercial não reconhecido"
+        },
+        {
+          "malha": "62911002054",
+          "codigo_original": "26091",
+          "comercial": "674",
+          "origem": "BRC4",
+          "motivo": "Comercial não reconhecido"
+        },
+        {
+          "malha": "62911002068",
+          "codigo_original": "96003",
+          "comercial": "032",
+          "origem": "BR24",
+          "motivo": "Comercial não reconhecido"
+        },
+        {
+          "malha": "62911002098",
+          "codigo_original": "28169",
+          "comercial": "031",
+          "origem": "BR06",
+          "motivo": "Comercial não reconhecido"
+        },
+        {
+          "malha": "62911002120",
+          "codigo_original": "26207",
+          "comercial": "988",
+          "origem": "BR03",
+          "motivo": "Comercial não reconhecido"
+        },
+        {
+          "malha": "62911002305",
+          "codigo_original": "26722",
+          "comercial": "369",
+          "origem": "BR18",
+          "motivo": "Comercial não reconhecido"
+        },
+        {
+          "malha": "62911002347",
+          "codigo_original": "89264",
+          "comercial": "369",
+          "origem": "BR02",
+          "motivo": "Comercial não reconhecido"
+        },
+        {
+          "malha": "62911002358",
+          "codigo_original": "25273",
+          "comercial": "406",
+          "origem": "BRC4",
+          "motivo": "Comercial não reconhecido"
+        },
+        {
+          "malha": "62911002403",
+          "codigo_original": "48028",
+          "comercial": "037",
+          "origem": "BR19",
+          "motivo": "Comercial não reconhecido"
+        },
+        {
+          "malha": "62911002406",
+          "codigo_original": "25356",
+          "comercial": "740",
+          "origem": "BR28",
+          "motivo": "Comercial não reconhecido"
+        },
+        {
+          "malha": "62911002485",
+          "codigo_original": "28453",
+          "comercial": "600",
+          "origem": "BR18",
+          "motivo": "Comercial não reconhecido"
+        },
+        {
+          "malha": "62911002521",
+          "codigo_original": "86816",
+          "comercial": "057",
+          "origem": "BR20",
+          "motivo": "Comercial não reconhecido"
+        },
+        {
+          "malha": "62911002569",
+          "codigo_original": "29396",
+          "comercial": "672",
+          "origem": "BRC4",
+          "motivo": "Comercial não reconhecido"
+        },
+        {
+          "malha": "62911002883",
+          "codigo_original": "88199",
+          "comercial": "907",
+          "origem": "BR27",
+          "motivo": "Comercial não reconhecido"
+        },
+        {
+          "malha": "62911002907",
+          "codigo_original": "25530",
+          "comercial": "187",
+          "origem": "BRC4",
+          "motivo": "Comercial não reconhecido"
+        },
+        {
+          "malha": "62911002988",
+          "codigo_original": "25230",
+          "comercial": "408",
+          "origem": "BRC4",
+          "motivo": "Comercial não reconhecido"
+        },
+        {
+          "malha": "62911001026",
+          "codigo_original": "26727",
+          "comercial": "031",
+          "origem": "BR18",
+          "motivo": "Comercial não reconhecido"
+        },
+        {
+          "malha": "62911001183",
+          "codigo_original": "25275",
+          "comercial": "664",
+          "origem": "BR17",
+          "motivo": "Comercial não reconhecido"
+        },
+        {
+          "malha": "62911001352",
+          "codigo_original": "28453",
+          "comercial": "860",
+          "origem": "BR13",
+          "motivo": "Comercial não reconhecido"
+        },
+        {
+          "malha": "62911001353",
+          "codigo_original": "25274",
+          "comercial": "694",
+          "origem": "BR11",
+          "motivo": "Comercial não reconhecido"
+        },
+        {
+          "malha": "62911001548",
+          "codigo_original": "26194",
+          "comercial": "057",
+          "origem": "BR24",
+          "motivo": "Comercial não reconhecido"
+        },
+        {
+          "malha": "62911001560",
+          "codigo_original": "26052",
+          "comercial": "033",
+          "origem": "BR18",
+          "motivo": "Comercial não reconhecido"
+        },
+        {
+          "malha": "62911001683",
+          "codigo_original": "86821",
+          "comercial": "187",
+          "origem": "BRC4",
+          "motivo": "Comercial não reconhecido"
+        },
+        {
+          "malha": "62911001748",
+          "codigo_original": "25266",
+          "comercial": "040",
+          "origem": "BR23",
+          "motivo": "Comercial não reconhecido"
+        },
+        {
+          "malha": "62911001929",
+          "codigo_original": "25395",
+          "comercial": "730",
+          "origem": "BR18",
+          "motivo": "Comercial não reconhecido"
+        },
+        {
+          "malha": "62911001994",
+          "codigo_original": "25256",
+          "comercial": "870",
+          "origem": "BR12",
+          "motivo": "Comercial não reconhecido"
+        },
+        {
+          "malha": "62911003020",
+          "codigo_original": "25042",
+          "comercial": "101",
+          "origem": "BR14",
+          "motivo": "Comercial não reconhecido"
+        },
+        {
+          "malha": "62911003055",
+          "codigo_original": "25326",
+          "comercial": "117",
+          "origem": "BR18",
+          "motivo": "Comercial não reconhecido"
+        },
+        {
+          "malha": "62911003058",
+          "codigo_original": "26108",
+          "comercial": "117",
+          "origem": "BR18",
+          "motivo": "Comercial não reconhecido"
+        },
+        {
+          "malha": "62911003144",
+          "codigo_original": "25283",
+          "comercial": "037",
+          "origem": "BR19",
+          "motivo": "Comercial não reconhecido"
+        },
+        {
+          "malha": "62911003149",
+          "codigo_original": "48047",
+          "comercial": "040",
+          "origem": "BR12",
+          "motivo": "Comercial não reconhecido"
+        },
+        {
+          "malha": "62911003151",
+          "codigo_original": "40609",
+          "comercial": "037",
+          "origem": "BR19",
+          "motivo": "Comercial não reconhecido"
+        },
+        {
+          "malha": "62911003156",
+          "codigo_original": "25531",
+          "comercial": "660",
+          "origem": "BRCJ",
+          "motivo": "Comercial não reconhecido"
+        },
+        {
+          "malha": "62911003315",
+          "codigo_original": "28453",
+          "comercial": "406",
+          "origem": "BRC4",
+          "motivo": "Comercial não reconhecido"
+        },
+        {
+          "malha": "62911003328",
+          "codigo_original": "84131",
+          "comercial": "037",
+          "origem": "BR19",
+          "motivo": "Comercial não reconhecido"
+        },
+        {
+          "malha": "62911003338",
+          "codigo_original": "25059",
+          "comercial": "187",
+          "origem": "BRC4",
+          "motivo": "Comercial não reconhecido"
+        },
+        {
+          "malha": "62911003361",
+          "codigo_original": "26254",
+          "comercial": "032",
+          "origem": "BR24",
+          "motivo": "Comercial não reconhecido"
+        },
+        {
+          "malha": "62911003403",
+          "codigo_original": "26820",
+          "comercial": "872",
+          "origem": "BR26",
+          "motivo": "Comercial não reconhecido"
+        },
+        {
+          "malha": "62911003504",
+          "codigo_original": "48048",
+          "comercial": "031",
+          "origem": "BR18",
+          "motivo": "Comercial não reconhecido"
+        }
+      ],
+      "profile": {
+        "s4Only": 275,
+        "sapOnly": 0,
+        "both": 1,
+        "neither": 0
+      }
+    },
+    "bufferInvalid": 2,
+    "bufferRecovered": 765,
+    "bufferDuplicates": 42,
+    "fui": 1409,
+    "derived": 15
+  },
+  "spVerified": [
+    {
+      "ecc": "BR16",
+      "name": "F. JACAREI",
+      "uf": [
+        "SP"
+      ]
+    },
+    {
+      "ecc": "BR23",
+      "name": "F. JAGUARIUNA",
+      "uf": [
+        "SP"
+      ]
+    },
+    {
+      "ecc": "BR33",
+      "name": "F. JUNDIAI",
+      "uf": [
+        "SP"
+      ]
+    },
+    {
+      "ecc": "BR34",
+      "name": "F. AGUDOS",
+      "uf": [
+        "SP"
+      ]
+    },
+    {
+      "ecc": "BR35",
+      "name": "F. GUARULHOS",
+      "uf": [
+        "SP"
+      ]
+    },
+    {
+      "ecc": "BR6A",
+      "name": "F. CDR São Paulo DC",
+      "uf": [
+        "SP"
+      ]
+    },
+    {
+      "ecc": "BR44",
+      "name": "C. Colorado Prod-DC",
+      "uf": [
+        "SP"
+      ]
+    }
+  ],
+  "comparisons": {
+    "skuCases": 273,
+    "commercials": 13,
+    "caseCount": 3549,
+    "stockCount": 7735,
+    "abCount": 6333,
+    "checks": 112632,
+    "maxDiff": 1.8189894035458565e-12,
+    "errors": [],
+    "totalErrors": 0
+  },
+  "examples": {
+    "sku188565": {
+      "cad": {
+        "eg": "188565",
+        "sap": "70975",
+        "s4": "26216",
+        "descricao": "SKOL LT 269ML SH C/15 MULTPACK 15",
+        "cx_plt": 299,
+        "hl_cx": 0.04035
+      },
+      "demanda": 38552.29,
+      "realizado": 1689.05,
+      "pendente": 8994.0957,
+      "promocoes": [
+        [
+          "Cerveja",
+          "2026-12-03",
+          "2026-12-13"
+        ],
+        [
+          "Cerveja",
+          "2026-12-03",
+          "2026-12-13"
+        ]
+      ],
+      "stock": [
+        [
+          "188565",
+          "SKOL LT 269ML SH C/15 MULTPACK 15",
+          "635 - COM CD DIADEMA",
+          "F. JACAREI",
+          125.02600791701505,
+          1508.3950264160155,
+          "Sem malha",
+          "—",
+          0,
+          1508.3950264160155
+        ],
+        [
+          "188565",
+          "SKOL LT 269ML SH C/15 MULTPACK 15",
+          "635 - COM CD DIADEMA",
+          "F. JAGUARIUNA",
+          471.92632564916147,
+          5693.625944743156,
+          "Sem malha",
+          "—",
+          0,
+          5693.625944743156
+        ],
+        [
+          "188565",
+          "SKOL LT 269ML SH C/15 MULTPACK 15",
+          "635 - COM CD DIADEMA",
+          "F. AGUDOS",
+          1.9966555183946488,
+          24.088949999999997,
+          "Sem malha",
+          "—",
+          0,
+          24.088949999999997
+        ],
+        [
+          "188565",
+          "SKOL LT 269ML SH C/15 MULTPACK 15",
+          "635 - COM CD DIADEMA",
+          "F. GUARULHOS",
+          852.3690671881012,
+          10283.534466450925,
+          "Sem malha",
+          "—",
+          0,
+          10283.534466450925
+        ]
+      ],
+      "supply": [
+        {
+          "origem": "BR5W",
+          "nome": "CDR Extrema",
+          "stock": 11573.146649999999,
+          "retirada": "Com malha comercial",
+          "wsnp": [
+            0,
+            1968.26,
+            1571.77,
+            1152.21,
+            0
+          ],
+          "edge": 1137.52,
+          "raw": 5829.76,
+          "physicalWeeks": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "first": ""
+        },
+        {
+          "origem": "BR35",
+          "nome": "F. GUARULHOS",
+          "stock": 10283.534466450925,
+          "retirada": "Sem malha comercial no relatório",
+          "wsnp": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "edge": 0,
+          "raw": 0,
+          "physicalWeeks": [
+            0,
+            8100.020399999999,
+            17700.0117,
+            2899.9948499999996,
+            10800.040649999999
+          ],
+          "first": "2026-12-10"
+        },
+        {
+          "origem": "BR46",
+          "nome": "F. UBERLANDIA",
+          "stock": 1296.3647999999998,
+          "retirada": "Sem malha comercial no relatório",
+          "wsnp": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "edge": 0,
+          "raw": 0,
+          "physicalWeeks": [
+            0,
+            6999.9987,
+            6999.998699999999,
+            6999.9987,
+            500.01719999999995
+          ],
+          "first": "2026-12-10"
+        },
+        {
+          "origem": "BR23",
+          "nome": "F. JAGUARIUNA",
+          "stock": 5693.625944743155,
+          "retirada": "Sem malha comercial no relatório",
+          "wsnp": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "edge": 0,
+          "raw": 0,
+          "physicalWeeks": [
+            0,
+            0,
+            0,
+            0,
+            13999.9974
+          ],
+          "first": "2026-12-28"
+        }
+      ],
+      "headers": [
+        "SKU EG",
+        "Produto",
+        "Comercial consultado",
+        "Origem",
+        "Malha comercial",
+        "Semanas registradas no Mesh",
+        "Data Hawking",
+        "Estoque físico D2 (PLT)",
+        "Estoque físico D2 (HL)",
+        "D2 com malha (PLT)",
+        "D2 com malha (HL)",
+        "D2 sem malha (HL)",
+        "WSNP S1 atribuída (HL)",
+        "WSNP S2 atribuída (HL)",
+        "WSNP S3 atribuída (HL)",
+        "WSNP S4 atribuída (HL)",
+        "WSNP S5 atribuída (HL)",
+        "WSNP mês atribuível (HL)",
+        "WSNP bucket fronteira (HL)",
+        "WSNP outros buckets não atribuídos (HL)",
+        "WSNP bruto buckets do recorte (HL)",
+        "Vínculo produção SE/SP",
+        "Primeira data física futura",
+        "Produção física S1 (HL)",
+        "Produção física S2 (HL)",
+        "Produção física S3 (HL)",
+        "Produção física S4 (HL)",
+        "Produção física S5 (HL)",
+        "Crítica"
+      ]
+    }
+  },
+  "sonda": {
+    "eg": "591475",
+    "name": "Sonda Supermercado",
+    "rede": "SONDA",
+    "short": "",
+    "gn": "Sabrina",
+    "gnShort": "Sabrina",
+    "gnSource": "FUI da rede",
+    "com": "635",
+    "comSource": "Buffer CDD + FUI da rede",
+    "unlinked": false,
+    "manual": false,
+    "status": "Vínculo automático por evidência"
+  },
+  "pairs": [
+    {
+      "eg": "2535",
+      "com": "109",
+      "stockSP": 521.368699965477,
+      "stockSPWithMesh": 0,
+      "stockSPWithoutMesh": 521.368699965477,
+      "wsnp": 0,
+      "wsnpBoundary": 0
+    },
+    {
+      "eg": "2535",
+      "com": "476",
+      "stockSP": 521.368699965477,
+      "stockSPWithMesh": 0,
+      "stockSPWithoutMesh": 521.368699965477,
+      "wsnp": 0,
+      "wsnpBoundary": 0
+    },
+    {
+      "eg": "2535",
+      "com": "635",
+      "stockSP": 521.368699965477,
+      "stockSPWithMesh": 0,
+      "stockSPWithoutMesh": 521.368699965477,
+      "wsnp": 0,
+      "wsnpBoundary": 0
+    },
+    {
+      "eg": "3475",
+      "com": "109",
+      "stockSP": 0,
+      "stockSPWithMesh": 0,
+      "stockSPWithoutMesh": 0,
+      "wsnp": 0,
+      "wsnpBoundary": 0
+    },
+    {
+      "eg": "3475",
+      "com": "476",
+      "stockSP": 0,
+      "stockSPWithMesh": 0,
+      "stockSPWithoutMesh": 0,
+      "wsnp": 0,
+      "wsnpBoundary": 0
+    },
+    {
+      "eg": "3475",
+      "com": "635",
+      "stockSP": 0,
+      "stockSPWithMesh": 0,
+      "stockSPWithoutMesh": 0,
+      "wsnp": 0,
+      "wsnpBoundary": 0
+    },
+    {
+      "eg": "3715",
+      "com": "109",
+      "stockSP": 2017.6497996116639,
+      "stockSPWithMesh": 0,
+      "stockSPWithoutMesh": 2017.6497996116639,
+      "wsnp": 0,
+      "wsnpBoundary": 0
+    },
+    {
+      "eg": "3715",
+      "com": "476",
+      "stockSP": 2017.6497996116639,
+      "stockSPWithMesh": 2000.07,
+      "stockSPWithoutMesh": 17.579799611663816,
+      "wsnp": 6.6434999999999995,
+      "wsnpBoundary": 1.4098
+    },
+    {
+      "eg": "3715",
+      "com": "635",
+      "stockSP": 2017.6497996116639,
+      "stockSPWithMesh": 2000.07,
+      "stockSPWithoutMesh": 17.579799611663816,
+      "wsnp": 2.6917999999999997,
+      "wsnpBoundary": 0.5014
+    },
+    {
+      "eg": "89193",
+      "com": "109",
+      "stockSP": 2589.4187503447642,
+      "stockSPWithMesh": 2589.4187503447642,
+      "stockSPWithoutMesh": 0,
+      "wsnp": 37.8638,
+      "wsnpBoundary": 11.1805
+    },
+    {
+      "eg": "89193",
+      "com": "476",
+      "stockSP": 2589.4187503447642,
+      "stockSPWithMesh": 2589.4187503447642,
+      "stockSPWithoutMesh": 0,
+      "wsnp": 458.207,
+      "wsnpBoundary": 139.542
+    },
+    {
+      "eg": "89193",
+      "com": "635",
+      "stockSP": 2589.4187503447642,
+      "stockSPWithMesh": 2589.4187503447642,
+      "stockSPWithoutMesh": 0,
+      "wsnp": 741.119,
+      "wsnpBoundary": 199.759
+    },
+    {
+      "eg": "90811",
+      "com": "109",
+      "stockSP": 6058.911676599228,
+      "stockSPWithMesh": 5899.655999999985,
+      "stockSPWithoutMesh": 159.25567659924278,
+      "wsnp": 7.223599999999999,
+      "wsnpBoundary": 2.0029
+    },
+    {
+      "eg": "90811",
+      "com": "476",
+      "stockSP": 6058.911676599228,
+      "stockSPWithMesh": 5899.655999999985,
+      "stockSPWithoutMesh": 159.25567659924278,
+      "wsnp": 92.26010000000001,
+      "wsnpBoundary": 24.5629
+    },
+    {
+      "eg": "90811",
+      "com": "635",
+      "stockSP": 6058.911676599228,
+      "stockSPWithMesh": 5899.655999999985,
+      "stockSPWithoutMesh": 159.25567659924278,
+      "wsnp": 156.3321,
+      "wsnpBoundary": 42.091
+    },
+    {
+      "eg": "111906",
+      "com": "109",
+      "stockSP": 3191.4899999999993,
+      "stockSPWithMesh": 0,
+      "stockSPWithoutMesh": 3191.4899999999993,
+      "wsnp": 0,
+      "wsnpBoundary": 0
+    },
+    {
+      "eg": "111906",
+      "com": "476",
+      "stockSP": 3191.4899999999993,
+      "stockSPWithMesh": 3171.5999999999995,
+      "stockSPWithoutMesh": 19.89,
+      "wsnp": 136.7691,
+      "wsnpBoundary": 49.2265
+    },
+    {
+      "eg": "111906",
+      "com": "635",
+      "stockSP": 3191.4899999999993,
+      "stockSPWithMesh": 3171.5999999999995,
+      "stockSPWithoutMesh": 19.89,
+      "wsnp": 168.2256,
+      "wsnpBoundary": 58.3561
+    },
+    {
+      "eg": "177576",
+      "com": "109",
+      "stockSP": 25.78730068817139,
+      "stockSPWithMesh": 0,
+      "stockSPWithoutMesh": 25.78730068817139,
+      "wsnp": 0.7622,
+      "wsnpBoundary": 0.1411
+    },
+    {
+      "eg": "177576",
+      "com": "476",
+      "stockSP": 25.78730068817139,
+      "stockSPWithMesh": 0,
+      "stockSPWithoutMesh": 25.78730068817139,
+      "wsnp": 23.7472,
+      "wsnpBoundary": 6.295
+    },
+    {
+      "eg": "177576",
+      "com": "635",
+      "stockSP": 25.78730068817139,
+      "stockSPWithMesh": 0,
+      "stockSPWithoutMesh": 25.78730068817139,
+      "wsnp": 55.82449999999999,
+      "wsnpBoundary": 12.6869
+    },
+    {
+      "eg": "181529",
+      "com": "109",
+      "stockSP": 3379.1423016357426,
+      "stockSPWithMesh": 3115.536,
+      "stockSPWithoutMesh": 263.60630163574217,
+      "wsnp": 88.4237,
+      "wsnpBoundary": 25.8433
+    },
+    {
+      "eg": "181529",
+      "com": "476",
+      "stockSP": 3379.1423016357426,
+      "stockSPWithMesh": 3115.536,
+      "stockSPWithoutMesh": 263.60630163574217,
+      "wsnp": 887.369,
+      "wsnpBoundary": 250.982
+    },
+    {
+      "eg": "181529",
+      "com": "635",
+      "stockSP": 3379.1423016357426,
+      "stockSPWithMesh": 3115.536,
+      "stockSPWithoutMesh": 263.60630163574217,
+      "wsnp": 1943.531,
+      "wsnpBoundary": 576.706
+    },
+    {
+      "eg": "188565",
+      "com": "109",
+      "stockSP": 17509.644387610097,
+      "stockSPWithMesh": 0,
+      "stockSPWithoutMesh": 17509.644387610097,
+      "wsnp": 0,
+      "wsnpBoundary": 0
+    },
+    {
+      "eg": "188565",
+      "com": "476",
+      "stockSP": 17509.644387610097,
+      "stockSPWithMesh": 0,
+      "stockSPWithoutMesh": 17509.644387610097,
+      "wsnp": 20442.37,
+      "wsnpBoundary": 5383.13
+    },
+    {
+      "eg": "188565",
+      "com": "635",
+      "stockSP": 17509.644387610097,
+      "stockSPWithMesh": 0,
+      "stockSPWithoutMesh": 17509.644387610097,
+      "wsnp": 4692.24,
+      "wsnpBoundary": 1137.52
+    },
+    {
+      "eg": "211193",
+      "com": "109",
+      "stockSP": 980.0496804188888,
+      "stockSPWithMesh": 0,
+      "stockSPWithoutMesh": 980.0496804188888,
+      "wsnp": 0,
+      "wsnpBoundary": 0
+    },
+    {
+      "eg": "211193",
+      "com": "476",
+      "stockSP": 980.0496804188888,
+      "stockSPWithMesh": 917.8418235484396,
+      "stockSPWithoutMesh": 62.20785687044921,
+      "wsnp": 83.7907,
+      "wsnpBoundary": 17.9466
+    },
+    {
+      "eg": "211193",
+      "com": "635",
+      "stockSP": 980.0496804188888,
+      "stockSPWithMesh": 917.8418235484396,
+      "stockSPWithoutMesh": 62.20785687044921,
+      "wsnp": 90.1627,
+      "wsnpBoundary": 24.4808
+    },
+    {
+      "eg": "340273",
+      "com": "109",
+      "stockSP": 7419.540730022078,
+      "stockSPWithMesh": 0,
+      "stockSPWithoutMesh": 7419.540730022078,
+      "wsnp": 0,
+      "wsnpBoundary": 0
+    },
+    {
+      "eg": "340273",
+      "com": "476",
+      "stockSP": 7419.540730022078,
+      "stockSPWithMesh": 7410.803675867964,
+      "stockSPWithoutMesh": 8.73705415411377,
+      "wsnp": 977.861,
+      "wsnpBoundary": 312.391
+    },
+    {
+      "eg": "340273",
+      "com": "635",
+      "stockSP": 7419.540730022078,
+      "stockSPWithMesh": 7410.803675867964,
+      "stockSPWithoutMesh": 8.73705415411377,
+      "wsnp": 189.4548,
+      "wsnpBoundary": 51.6084
+    },
+    {
+      "eg": "343202",
+      "com": "109",
+      "stockSP": 3257.761216423096,
+      "stockSPWithMesh": 0,
+      "stockSPWithoutMesh": 3257.761216423096,
+      "wsnp": 0,
+      "wsnpBoundary": 0
+    },
+    {
+      "eg": "343202",
+      "com": "476",
+      "stockSP": 3257.761216423096,
+      "stockSPWithMesh": 3231.2460164414065,
+      "stockSPWithoutMesh": 26.515199981689452,
+      "wsnp": 272.1759,
+      "wsnpBoundary": 95.6453
+    },
+    {
+      "eg": "343202",
+      "com": "635",
+      "stockSP": 3257.761216423096,
+      "stockSPWithMesh": 3231.2460164414065,
+      "stockSPWithoutMesh": 26.515199981689452,
+      "wsnp": 15.694099999999999,
+      "wsnpBoundary": 5.6589
+    },
+    {
+      "eg": "346080",
+      "com": "109",
+      "stockSP": 6128.517355288331,
+      "stockSPWithMesh": 4834.5593574550785,
+      "stockSPWithoutMesh": 1293.9579978332517,
+      "wsnp": 690.822,
+      "wsnpBoundary": 177.938
+    },
+    {
+      "eg": "346080",
+      "com": "476",
+      "stockSP": 6128.517355288331,
+      "stockSPWithMesh": 0,
+      "stockSPWithoutMesh": 6128.517355288331,
+      "wsnp": 342.6346,
+      "wsnpBoundary": 82.1001
+    },
+    {
+      "eg": "346080",
+      "com": "635",
+      "stockSP": 6128.517355288331,
+      "stockSPWithMesh": 0,
+      "stockSPWithoutMesh": 6128.517355288331,
+      "wsnp": 820.2900000000001,
+      "wsnpBoundary": 199.164
+    },
+    {
+      "eg": "353193",
+      "com": "109",
+      "stockSP": 119.24691414495852,
+      "stockSPWithMesh": 0,
+      "stockSPWithoutMesh": 119.24691414495852,
+      "wsnp": 0,
+      "wsnpBoundary": 0
+    },
+    {
+      "eg": "353193",
+      "com": "476",
+      "stockSP": 119.24691414495852,
+      "stockSPWithMesh": 0,
+      "stockSPWithoutMesh": 119.24691414495852,
+      "wsnp": 73.3528,
+      "wsnpBoundary": 16.9333
+    },
+    {
+      "eg": "353193",
+      "com": "635",
+      "stockSP": 119.24691414495852,
+      "stockSPWithMesh": 0,
+      "stockSPWithoutMesh": 119.24691414495852,
+      "wsnp": 0,
+      "wsnpBoundary": 0
+    }
+  ],
+  "roundtrip": [
+    {
+      "key": "cad",
+      "bytes": 3033811,
+      "byteExact": true
+    },
+    {
+      "key": "o9",
+      "bytes": 7037610,
+      "byteExact": true
+    },
+    {
+      "key": "estoque",
+      "bytes": 434100,
+      "byteExact": true
+    },
+    {
+      "key": "malha",
+      "bytes": 11542792,
+      "byteExact": true
+    },
+    {
+      "key": "producao",
+      "bytes": 794838,
+      "byteExact": true
+    },
+    {
+      "key": "promocoes",
+      "bytes": 36332,
+      "byteExact": true
+    },
+    {
+      "key": "weekly",
+      "bytes": 528387,
+      "byteExact": true
+    },
+    {
+      "key": "fui",
+      "bytes": 2299700,
+      "byteExact": true
+    },
+    {
+      "key": "cubo",
+      "bytes": 1223061,
+      "byteExact": true
+    },
+    {
+      "key": "buffer",
+      "bytes": 7098167,
+      "byteExact": true
+    }
+  ],
+  "excel": {
+    "sheet64Rows": 5,
+    "sheet65Rows": 5,
+    "links": "<workbook><sheets><sheet name=\"Abastecimento por origem\" sheetId=\"64\" r:id=\"rId64\"/><sheet name=\"Estoque SP x malha\" sheetId=\"65\" r:id=\"rId65\"/></sheets></workbook>",
+    "expected64": 5,
+    "expected65": 5
+  }
+}
