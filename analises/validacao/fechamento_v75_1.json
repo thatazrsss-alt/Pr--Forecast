@@ -1,0 +1,92 @@
+{
+  "version": "V75.1 candidata",
+  "html": "analises/atual/Forecast_AS_v75_1_CANDIDATA.html",
+  "htmlBlob": "1cd43aaf7b439948436b33b1511950a2f6a46ea3",
+  "matrix": "analises/validacao/forecast_v75_1_matriz_reexecutada.csv",
+  "matrixBlob": "b44c69476a083a803a7a55b4362b3c947b6f6375",
+  "status": "APROVADO_MOTOR_E_ARITMETICA_COM_RESSALVAS; ACEITE_OPERACIONAL_PENDENTE",
+  "checks": {
+    "sourceRead": 10,
+    "realEngineReexecution": {
+      "sku": 411,
+      "pairs": 5343,
+      "com": 13,
+      "validatedPairs": 4510,
+      "macroConflicts": 0
+    },
+    "matrixAudit": {
+      "rows": 5343,
+      "errors": 0,
+      "commercialSelections": 8191,
+      "selectionErrors": 0
+    },
+    "excelFormulaEvaluation": {
+      "simulations": 26728,
+      "mismatches": 0,
+      "method": "Avaliador independente de expressões, não Excel nativo; alteração visual posterior não modifica fórmulas"
+    },
+    "sourceManifest": {
+      "sources": 10,
+      "bytes": 34028798,
+      "sha256": 10,
+      "jsonRoundTrip": true,
+      "missingDuplicateWrongSizeTamperRejected": true,
+      "method": "Funções reais de manifesto; não reabertura DOM"
+    },
+    "buffer": {
+      "sourceHL": 863934.4459539835,
+      "portfolioHL": 855644.1388940006,
+      "outsidePortfolioHL": 8290.30706,
+      "outsideSku": 122,
+      "recoveredDateRows": 765,
+      "recoveredDateHL": 12878.376,
+      "skuDiscrepancies": 0
+    },
+    "cubo": {
+      "detailHL": 6931506.782940274,
+      "sourceTotalHL": 7993724.141982395,
+      "differenceHL": -1062217.359042121,
+      "sourceTotalIsFixed": true,
+      "recoveredS4": 61,
+      "recoveredHL": 5058.02752
+    },
+    "decision": {
+      "blocked": 3849,
+      "alignment": 628,
+      "validate": 866,
+      "positiveConservative": 387,
+      "positiveSku": 79,
+      "zeroConservative": 241
+    },
+    "visualStatic": {
+      "changes": [
+        "Título V75.1",
+        "Destaque de status",
+        "Potencial após carteira na matriz",
+        "Escopo do Buffer atualizado conforme confirmação"
+      ],
+      "renderedReview": "NOT_RUN"
+    }
+  },
+  "evidence": [
+    "diagnostico_independente_cubo_buffer_v75_1.json",
+    "reexecucao_v75_1_dez_bases.json",
+    "auditoria_v75_1_recortes_e_matriz.json",
+    "paridade_formula_motor_v75_1.json",
+    "persistencia_manifesto_real_v75_1.json"
+  ],
+  "pending": [
+    "Explicar total fixo do Cubo junto à fonte original",
+    "Confirmar escopo e sobreposição do Buffer; não excluir status automaticamente",
+    "Validar cobertura Mesh 402 e 675",
+    "Executar reabertura HTML e JSON no navegador real; revisar screenshots, cliques e downloads",
+    "Gerar arquivo XLSX e abrir/recalcular em Microsoft Excel nativo; não realizado neste ambiente"
+  ],
+  "decisions": [
+    "Manter carteira bruta, duplicados e faturamento histórico negativo",
+    "Não somar potencial de origem compartilhada como reserva física",
+    "Alerta histórico >50% permanece provisório",
+    "V75 permanece versão oficial; V75.1 candidata"
+  ],
+  "environment": "As fontes foram acessadas via GitHub em ambiente JS sem DOM real. O container local não resolve github.com e não recebeu os 34 MB de bases; Microsoft Excel nativo não disponível."
+}
