@@ -1,19 +1,21 @@
 # Forecast AS | LOG SP
 
 ## Versão atual
-- [V71 — Excel reconciliado e disponibilidade agregada](analises/atual/Forecast_AS_v71_CANDIDATA_EXCEL_RECONCILIADO.html): candidata à homologação de interface e Excel.
-- [V70 — execução com 10 bases reais](analises/validacao/homologacao_v70_bases_reais.json): referência numérica mantida pela V71.
-- [Validação técnica V71](analises/validacao/homologacao_v71_excel_reconciliado.json): testes de sintaxe e geração de fórmulas, limitações explícitas.
+- [V72 — fechamento gerencial](analises/atual/Forecast_AS_v72_CANDIDATA_FINAL.html) — candidata à homologação final no navegador e no Excel.
+- [Relatório de fechamento V72](analises/validacao/homologacao_v72_fechamento.json)
+- [Auditoria das 388 críticas corrigidas](analises/validacao/forecast_v72_auditoria_criticas_2026-12.csv)
+- [V71 — versão anterior](analises/atual/Forecast_AS_v71_CANDIDATA_EXCEL_RECONCILIADO.html)
 
-## Exportações de referência (V70)
+## Referência numérica com 10 bases reais (V70)
+- [Relatório V70](analises/validacao/homologacao_v70_bases_reais.json)
 - [Resumo SKU](analises/validacao/forecast_v70_resumo_sku_2026-12.csv)
 - [Resumo comercial](analises/validacao/forecast_v70_resumo_comercial_2026-12.csv)
 - [Detalhe SKU × comercial](analises/validacao/forecast_v70_detalhe_sku_comercial_2026-12.csv)
 
 ## Organização
-- [Bases originais](bases/): 10 fontes, preservadas sem alteração.
+- [Bases originais](bases/) — 10 fontes preservadas.
 - [Versões atuais](analises/atual/)
 - [Histórico](analises/historico/)
 - [Modelo CRF original](modelos/)
 
-A oferta agregada soma elegibilidade por comercial e não reserva estoque físico. A cobertura de Mesh para 402 e 675 permanece não validada. O Cubo é somado pelo detalhe qtd_hl. A divergência com o totalizador da fonte não foi explicada. A abertura no navegador, a persistência integral de fontes e o recálculo nativo do Excel ainda requerem homologação.
+A V72 preserva o motor de oferta e corrige o direcional frente ao saldo após pendente. As 388 recomendações incompatíveis da V70 foram verificadas em testes de função da V72. Os totais foram reconciliados sobre o detalhe real exportado na V70. A disponibilidade soma elegibilidade comercial, sem reserva física. Comerciais 402 e 675 permanecem sem cobertura Mesh validada. O Cubo utiliza a soma do detalhe qtd_hl, cuja diferença frente ao totalizador da fonte não foi explicada. A persistência foi testada com dez arquivos sintéticos; abertura/reabertura real no navegador e recálculo nativo do Excel permanecem pendentes.
