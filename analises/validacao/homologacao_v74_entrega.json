@@ -1,0 +1,56 @@
+{
+  "version": "v74",
+  "status": "Candidata única de entrega; aceite operacional integral pendente",
+  "htmlBlob": "9f40eb2e339eede4308693906f14fb962b0c947d",
+  "htmlCommit": "dfcf3c409beeadffc6776b0845ed04e218137ce3",
+  "mergedVersions": [
+    "d72efdab0540199e180bf55fe82a76dfc44a2389",
+    "740d92c02a05a7a510d6f4c4d5ba4ff65e7bcd57"
+  ],
+  "changes": [
+    "Consolida reconstrução do DOM original com manifesto SHA-256, recuperação de filtros e conferência local.",
+    "Bloqueia salvamento e restauração concorrente durante recuperação de fontes.",
+    "Preserva motor, fórmulas e regras gerenciais V73."
+  ],
+  "tests": {
+    "scriptSyntax": 16,
+    "markedSourceNodes": 26,
+    "isolatedChromium": {
+      "runs": 5,
+      "reopens": 4,
+      "syntheticSources": 10,
+      "duplicateIds": 0,
+      "pageErrors": 0,
+      "scriptEndTagPayloadPreserved": true,
+      "scope": "Exact buildPortable73 in representative minimal DOM via page.set_content, not full app."
+    },
+    "realExport": {
+      "source": "forecast_v70_detalhe_sku_comercial_2026-12.csv",
+      "sha": "685c28af5b42751266be6533b15d0299ea06cac2",
+      "testedSelections": 106,
+      "breakdown": "13 individuais, 78 pares, todos, 13 exclusões individuais e seleção vazia",
+      "maxReconciliationErrorHL": 5.587935447692871e-9,
+      "sku": 411,
+      "commercials": 13,
+      "pairs": 5343,
+      "validPairs": 4510,
+      "macroConflicts": 0,
+      "offerHL": 3258277.8793021697,
+      "demandHL": 863971.1200000005,
+      "realizedHL": 156428.29999999987,
+      "pendingHL": 855644.1388940006,
+      "positiveHeadroomHL": 203133.04253600008
+    }
+  },
+  "operationalRunner": {
+    "path": "analises/validacao/aceite_operacional_v74.py",
+    "status": "Published, not executed against complete app in this environment",
+    "scope": "Local browser import of 10 real source files, source SHA, aggregate, filters and proposal, save/reopen, XLSX packaging, optional Microsoft Excel COM recalculation."
+  },
+  "limitations": [
+    "No full rerun of raw files or native Excel in current environment; GitHub hostname unavailable from container.",
+    "Mesh 402 and 675 not validated; offer sums commercial eligibility, not reserved physical stock.",
+    "Cubo source totalizer remains discrepant from detail qtd_hl; Buffer scope not confirmed.",
+    "Existing CSV outputs are V70 baseline, not new full V74 outputs."
+  ]
+}
