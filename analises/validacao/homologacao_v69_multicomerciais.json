@@ -1,0 +1,58 @@
+{
+  "version": "v69",
+  "htmlBlob": "90fa72834ba37ea8c70c007081293acf35233ce4",
+  "scope": "Synthetic tests on actual published combine69 code, 13 commercial codes, two SKUs, duplicate input, partial validity and empty selection; static inspection of shared CSV/Excel path. No real-source full recalculation or browser execution.",
+  "values": {
+    "all": {
+      "commercials": 13,
+      "skus": 2,
+      "pairs": 26,
+      "known": 25,
+      "offer": 115,
+      "macro": 300,
+      "pend": 20,
+      "real": 40,
+      "commercialOfferSum": 115
+    },
+    "single": {
+      "offer": 1,
+      "macro": 300
+    },
+    "two": {
+      "offer": 5,
+      "macro": 300
+    },
+    "none": {
+      "offer": 0,
+      "skus": 0
+    }
+  },
+  "syntaxScripts": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "controls": {
+    "facet": true,
+    "persisted": true,
+    "excel": true,
+    "csv": true
+  },
+  "limitations": [
+    "Availability sum is commercial eligibility, not physical inventory reservation; origins can overlap.",
+    "Excel summary tabs are export snapshots; not live recalculated.",
+    "Real 10-base run and browser UI not executed."
+  ]
+}
