@@ -1,7 +1,9 @@
 # Forecast AS | LOG SP
 
 ## Versão atual
-- [V72 — fechamento gerencial](analises/atual/Forecast_AS_v72_CANDIDATA_FINAL.html) — candidata à homologação final no navegador e no Excel.
+- [V73 — integridade e persistência final](analises/atual/Forecast_AS_v73_CANDIDATA_PERSISTENCIA_FINAL.html) — candidata de entrega, com conferência local e recuperação dos filtros.
+- [Relatório de validação V73](analises/validacao/homologacao_v73_persistencia_final.json) — 91 testes de seleção com detalhe real, SHA-256 e limitações.
+- [V72 — fechamento gerencial anterior](analises/atual/Forecast_AS_v72_CANDIDATA_FINAL.html) — candidata à homologação final no navegador e no Excel.
 - [Relatório de fechamento V72](analises/validacao/homologacao_v72_fechamento.json)
 - [Auditoria das 388 críticas corrigidas](analises/validacao/forecast_v72_auditoria_criticas_2026-12.csv)
 - [V71 — versão anterior](analises/atual/Forecast_AS_v71_CANDIDATA_EXCEL_RECONCILIADO.html)
@@ -19,3 +21,5 @@
 - [Modelo CRF original](modelos/)
 
 A V72 preserva o motor de oferta e corrige o direcional frente ao saldo após pendente. As 388 recomendações incompatíveis da V70 foram verificadas em testes de função da V72. Os totais foram reconciliados sobre o detalhe real exportado na V70. A disponibilidade soma elegibilidade comercial, sem reserva física. Comerciais 402 e 675 permanecem sem cobertura Mesh validada. O Cubo utiliza a soma do detalhe qtd_hl, cuja diferença frente ao totalizador da fonte não foi explicada. A persistência foi testada com dez arquivos sintéticos; abertura/reabertura real no navegador e recálculo nativo do Excel permanecem pendentes.
+
+A V73 preserva o motor da V72, confirma a reconciliação em 91 recortes (individuais e pares), adiciona manifesto de integridade e botão de conferência. Teste de reabertura integral e Excel nativo continua necessário para o aceite final.
