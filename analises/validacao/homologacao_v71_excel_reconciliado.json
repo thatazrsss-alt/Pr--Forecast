@@ -1,0 +1,38 @@
+{
+  "version": "v71",
+  "htmlBlob": "72ffbeba447c73cbefd3c06340f489b44bbf878f",
+  "commit": "e951cba032baafe31f3331ba27a8d4262856c4bc",
+  "base": "v70",
+  "scope": "Static syntax and generated formula structure, no full browser/Excel execution. Engine untouched; numeric results inherited from v70 real-source run.",
+  "tests": {
+    "scriptSyntax": 15,
+    "generatedFormulaCountSmallFixture": 41,
+    "maxFormulaLengthSmallFixture": 2364,
+    "formulaBalance": "pass",
+    "macroFields": "dynamic, unique SKU; identical repeated values counted once; blanks preserved; divergent values blank",
+    "historicClientNetwork": "dynamic unique SKU",
+    "stockWsnpCommercialHistory": "sum by commercial",
+    "statusAndKpiConflict": "dynamic",
+    "percentHtmlCsv": "formatted as percent",
+    "excelPercent": "numeric ratio with percentage style"
+  },
+  "baseline": {
+    "uniqueSku": 411,
+    "commercials": 13,
+    "pairs": 5343,
+    "validPairs": 4510,
+    "offerHL": 3258277.8793021697,
+    "meshMissing": [
+      "402",
+      "675"
+    ],
+    "cuboDetailHL": 6931506.782940274,
+    "cuboTotalizerHL": 7993724.141982395
+  },
+  "limitations": [
+    "Excel formula recalculation not exercised in native Excel; formula checks only. Excel exported row universe and comments remain snapshots.",
+    "HTML browser loading, downloads and complete ten-source save/reopen not exercised.",
+    "Cubo source totalizer differs from sum of detail; no alternative HL field used. Historical commercial scope is filtered and requires client/commercial mapping.",
+    "Aggregated offer is a sum of eligibility, not physical reservation."
+  ]
+}
