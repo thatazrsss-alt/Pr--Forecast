@@ -1,6 +1,13 @@
 # Forecast AS | LOG SP
 
 ## Versão atual
+- [V75 — direcional de pedido e matriz de decisão](analises/atual/Forecast_AS_v75_DIRECIONAL_PEDIDO.html) — recomendada para conferência operacional; decisão unificada, carteira vinculada/sem vínculo, histórico e janela promocional.
+- [Homologação final V75 com 10 bases originais](analises/validacao/homologacao_v75_final_10_bases.json) — 5.343 combinações recalculadas, 411 SKUs, zero inconsistência entre status e regra de decisão testada.
+- [Matriz editável completa V75](analises/validacao/forecast_v75_matriz_decisao_2026-12.csv) — 28 colunas de decisão e rastreabilidade.
+
+A execução independente confirma 6.931.506,78 HL no detalhe do Cubo, por EG cliente e EG rede. O total fixo na própria fonte é 7.993.724,14 HL e não reconcilia. O Buffer permanece bruto; sem confirmação do escopo, oportunidades são condicionais. A projeção consolidada por rede é validada no HTML; a proposta editável Excel utiliza regra conservadora. Aceite integral no navegador e recálculo Excel nativo ainda pendentes.
+
+## Entrega anterior V74
 - [V74 — entrega consolidada](analises/atual/Forecast_AS_v74_ENTREGA.html) — versão recomendada para aceite operacional, reúne as duas variantes V73.
 - [Homologação V74](analises/validacao/homologacao_v74_entrega.json) — 106 recortes reais exportados, quatro reaberturas isoladas no Chromium.
 - [Roteiro automatizado de aceite local](analises/validacao/aceite_operacional_v74.py) — navegador com as dez bases reais, XLSX e Excel nativo opcional; execução integral ainda pendente.
