@@ -1,0 +1,366 @@
+{
+  "scope": "Estoque Final D2: união de origens de referência, fornecedoras SE/SP no mês, origens ASVD positivas no mês e malha comercial do SKU. Conversão CAD PLT × CX/PLT × HL/CX. Recomputação independente por registros brutos.",
+  "regions": [
+    "BR09",
+    "BR13",
+    "BR14",
+    "BR15",
+    "BR16",
+    "BR17",
+    "BR19",
+    "BR20",
+    "BR21",
+    "BR22",
+    "BR23",
+    "BR29",
+    "BR33",
+    "BR34",
+    "BR35",
+    "BR40",
+    "BR45",
+    "BR46",
+    "BR51",
+    "BR5W",
+    "BR6A",
+    "BRCH",
+    "BRDF"
+  ],
+  "checks": [
+    {
+      "com": "635",
+      "eg": "2535",
+      "independent": 666.9158007788659,
+      "engine": 666.9158007788659,
+      "diff": 0,
+      "pass": true
+    },
+    {
+      "com": "635",
+      "eg": "3475",
+      "independent": 0,
+      "engine": 0,
+      "diff": 0,
+      "pass": true
+    },
+    {
+      "com": "635",
+      "eg": "3715",
+      "independent": 2558.5385201778804,
+      "engine": 2558.5385201778804,
+      "diff": 0,
+      "pass": true
+    },
+    {
+      "com": "635",
+      "eg": "89193",
+      "independent": 5534.572229879371,
+      "engine": 5534.572229879371,
+      "diff": 0,
+      "pass": true
+    },
+    {
+      "com": "635",
+      "eg": "90811",
+      "independent": 7081.372963912152,
+      "engine": 7081.372963912152,
+      "diff": 0,
+      "pass": true
+    },
+    {
+      "com": "635",
+      "eg": "111906",
+      "independent": 4872.511233869019,
+      "engine": 4872.511233869019,
+      "diff": 0,
+      "pass": true
+    },
+    {
+      "com": "635",
+      "eg": "177576",
+      "independent": 3158.305700688172,
+      "engine": 3158.305700688172,
+      "diff": 0,
+      "pass": true
+    },
+    {
+      "com": "635",
+      "eg": "181529",
+      "independent": 10359.73760265341,
+      "engine": 10359.73760265341,
+      "diff": 0,
+      "pass": true
+    },
+    {
+      "com": "635",
+      "eg": "188565",
+      "independent": 32660.262387610095,
+      "engine": 32660.262387610095,
+      "diff": 0,
+      "pass": true
+    },
+    {
+      "com": "635",
+      "eg": "211193",
+      "independent": 1242.344040981328,
+      "engine": 1242.3440409813277,
+      "diff": 2.2737367544323206e-13,
+      "pass": true
+    },
+    {
+      "com": "635",
+      "eg": "340273",
+      "independent": 16946.845126712637,
+      "engine": 16946.845126712637,
+      "diff": 0,
+      "pass": true
+    },
+    {
+      "com": "635",
+      "eg": "343202",
+      "independent": 4883.194233187797,
+      "engine": 4883.194233187798,
+      "diff": -9.094947017729282e-13,
+      "pass": true
+    },
+    {
+      "com": "635",
+      "eg": "346080",
+      "independent": 9099.429355288332,
+      "engine": 9099.429355288332,
+      "diff": 0,
+      "pass": true
+    },
+    {
+      "com": "635",
+      "eg": "353193",
+      "independent": 2408.9542281526597,
+      "engine": 2408.954228152659,
+      "diff": 4.547473508864641e-13,
+      "pass": true
+    },
+    {
+      "com": "476",
+      "eg": "2535",
+      "independent": 666.9158007788659,
+      "engine": 666.9158007788659,
+      "diff": 0,
+      "pass": true
+    },
+    {
+      "com": "476",
+      "eg": "3475",
+      "independent": 0,
+      "engine": 0,
+      "diff": 0,
+      "pass": true
+    },
+    {
+      "com": "476",
+      "eg": "3715",
+      "independent": 2558.5385201778804,
+      "engine": 2558.5385201778804,
+      "diff": 0,
+      "pass": true
+    },
+    {
+      "com": "476",
+      "eg": "89193",
+      "independent": 5534.572229879371,
+      "engine": 5534.572229879371,
+      "diff": 0,
+      "pass": true
+    },
+    {
+      "com": "476",
+      "eg": "90811",
+      "independent": 7081.372963912152,
+      "engine": 7081.372963912152,
+      "diff": 0,
+      "pass": true
+    },
+    {
+      "com": "476",
+      "eg": "111906",
+      "independent": 4872.511233869019,
+      "engine": 4872.511233869019,
+      "diff": 0,
+      "pass": true
+    },
+    {
+      "com": "476",
+      "eg": "177576",
+      "independent": 3158.305700688172,
+      "engine": 3158.305700688172,
+      "diff": 0,
+      "pass": true
+    },
+    {
+      "com": "476",
+      "eg": "181529",
+      "independent": 10359.73760265341,
+      "engine": 10359.73760265341,
+      "diff": 0,
+      "pass": true
+    },
+    {
+      "com": "476",
+      "eg": "188565",
+      "independent": 32660.262387610095,
+      "engine": 32660.262387610095,
+      "diff": 0,
+      "pass": true
+    },
+    {
+      "com": "476",
+      "eg": "211193",
+      "independent": 1242.344040981328,
+      "engine": 1242.3440409813277,
+      "diff": 2.2737367544323206e-13,
+      "pass": true
+    },
+    {
+      "com": "476",
+      "eg": "340273",
+      "independent": 16946.845126712637,
+      "engine": 16946.845126712637,
+      "diff": 0,
+      "pass": true
+    },
+    {
+      "com": "476",
+      "eg": "343202",
+      "independent": 4883.194233187797,
+      "engine": 4883.194233187798,
+      "diff": -9.094947017729282e-13,
+      "pass": true
+    },
+    {
+      "com": "476",
+      "eg": "346080",
+      "independent": 9099.429355288332,
+      "engine": 9099.429355288332,
+      "diff": 0,
+      "pass": true
+    },
+    {
+      "com": "476",
+      "eg": "353193",
+      "independent": 2408.9542281526597,
+      "engine": 2408.954228152659,
+      "diff": 4.547473508864641e-13,
+      "pass": true
+    },
+    {
+      "com": "109",
+      "eg": "2535",
+      "independent": 666.9158007788659,
+      "engine": 666.9158007788659,
+      "diff": 0,
+      "pass": true
+    },
+    {
+      "com": "109",
+      "eg": "3475",
+      "independent": 0,
+      "engine": 0,
+      "diff": 0,
+      "pass": true
+    },
+    {
+      "com": "109",
+      "eg": "3715",
+      "independent": 2558.5385201778804,
+      "engine": 2558.5385201778804,
+      "diff": 0,
+      "pass": true
+    },
+    {
+      "com": "109",
+      "eg": "89193",
+      "independent": 5534.572229879371,
+      "engine": 5534.572229879371,
+      "diff": 0,
+      "pass": true
+    },
+    {
+      "com": "109",
+      "eg": "90811",
+      "independent": 7081.372963912152,
+      "engine": 7081.372963912152,
+      "diff": 0,
+      "pass": true
+    },
+    {
+      "com": "109",
+      "eg": "111906",
+      "independent": 4872.511233869019,
+      "engine": 4872.511233869019,
+      "diff": 0,
+      "pass": true
+    },
+    {
+      "com": "109",
+      "eg": "177576",
+      "independent": 3158.305700688172,
+      "engine": 3158.305700688172,
+      "diff": 0,
+      "pass": true
+    },
+    {
+      "com": "109",
+      "eg": "181529",
+      "independent": 10359.73760265341,
+      "engine": 10359.73760265341,
+      "diff": 0,
+      "pass": true
+    },
+    {
+      "com": "109",
+      "eg": "188565",
+      "independent": 32660.262387610095,
+      "engine": 32660.26238761009,
+      "diff": 3.637978807091713e-12,
+      "pass": true
+    },
+    {
+      "com": "109",
+      "eg": "211193",
+      "independent": 1242.344040981328,
+      "engine": 1242.3440409813277,
+      "diff": 2.2737367544323206e-13,
+      "pass": true
+    },
+    {
+      "com": "109",
+      "eg": "340273",
+      "independent": 16946.845126712637,
+      "engine": 16946.84512671264,
+      "diff": -3.637978807091713e-12,
+      "pass": true
+    },
+    {
+      "com": "109",
+      "eg": "343202",
+      "independent": 4883.194233187797,
+      "engine": 4883.194233187798,
+      "diff": -9.094947017729282e-13,
+      "pass": true
+    },
+    {
+      "com": "109",
+      "eg": "346080",
+      "independent": 9099.429355288332,
+      "engine": 9099.429355288332,
+      "diff": 0,
+      "pass": true
+    },
+    {
+      "com": "109",
+      "eg": "353193",
+      "independent": 2408.9542281526597,
+      "engine": 2408.954228152659,
+      "diff": 4.547473508864641e-13,
+      "pass": true
+    }
+  ]
+}
