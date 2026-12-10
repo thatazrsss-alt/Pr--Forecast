@@ -1,0 +1,66 @@
+{
+  "version": "v73",
+  "htmlBlob": "740d92c02a05a7a510d6f4c4d5ba4ff65e7bcd57",
+  "htmlCommit": "cb9a42cb97d65333bd4c79a9398c4e0c9b0f48dc",
+  "status": "candidata de entrega; aceite completo de interface e Excel ainda não comprovado",
+  "changes": [
+    "Manifesto com tamanho em bytes e SHA-256 quando WebCrypto disponível",
+    "Validação de manifesto JSON antes de limpar complementos",
+    "Pré-classificação das fontes antes de aplicar a restauração",
+    "Reconstrução do seletor promocional e restauração do recorte salvo",
+    "Restauração da aba previsão",
+    "Botão de conferência local com relatório JSON"
+  ],
+  "tests": {
+    "scriptSyntax": 16,
+    "manifestSynthetic": {
+      "valid": 10,
+      "saved": 10,
+      "rejectMissing": true,
+      "rejectDuplicate": true,
+      "rejectUnknown": true,
+      "rejectSizeMismatch": true
+    },
+    "webCryptoNode22": {
+      "files": 10,
+      "allHashes": true,
+      "byteIdentical": true,
+      "tamperSameLengthRejected": true,
+      "scope": "Funções de manifesto copiadas da V73, usando File e WebCrypto nativos de Node; não é teste DOM nem integração das fontes reais"
+    },
+    "realExport": {
+      "source": "analises/validacao/forecast_v70_detalhe_sku_comercial_2026-12.csv",
+      "sha": "685c28af5b42751266be6533b15d0299ea06cac2",
+      "scope": "Função combine69 da V73 aplicada aos registros reais exportados V70; não é nova leitura das dez bases brutas",
+      "sku": 411,
+      "commercials": 13,
+      "pairs": 5343,
+      "validPairs": 4510,
+      "subsetTests": 91,
+      "subsetBreakdown": "13 comerciais individuais e 78 pares distintos",
+      "macroConflicts": 0,
+      "offerHL": 3258277.8793021697,
+      "byCommercialHL": 3258277.8793021697,
+      "stockHL": 2908605.8319021673,
+      "wsnpHL": 349672.04740000004,
+      "demandHL": 863971.1200000005,
+      "realizedHL": 156428.29999999987,
+      "pendingHL": 855644.1388940006,
+      "positiveHeadroomHL": 203133.04253600008
+    }
+  },
+  "limitations": [
+    "Chromium local bloqueou abertura file:// com ERR_BLOCKED_BY_ADMINISTRATOR; clone do GitHub no ambiente não resolve host. Não foi executado teste integral de interface/salvar/reabrir com as dez bases reais.",
+    "Excel nativo e recálculo não executados. Fórmulas permanecem as da V71/V72.",
+    "402 e 675 sem cobertura Mesh validada. Disponibilidade é soma de elegibilidade, não reserva física.",
+    "Cubo: detalhe qtd_hl 6.931.506,78 HL; totalizador 7.993.724,14 HL; causa da divergência não confirmada.",
+    "Escopo do Buffer bruto não confirmado."
+  ],
+  "acceptance": [
+    "Abrir V73 localmente e carregar as dez bases, gerar Forecast",
+    "Selecionar todos os comerciais no gerencial, conferir 411 SKUs e 3.258.277,88 HL no recorte integral de referência",
+    "Usar Conferir sessão e baixar relatório JSON",
+    "Salvar HTML, fechar e reabrir; confirmar 10/10, filtros, propostas e mesmos hashes/totais",
+    "Exportar Excel, abrir no Excel nativo, confirmar resumo e recalcular; validar edição de proposta e exportações"
+  ]
+}
