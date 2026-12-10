@@ -1,0 +1,417 @@
+{
+  "sources": [
+    {
+      "name": "CAD Outubro 26.xlsx",
+      "key": "cad",
+      "sha": "8550afa132c5827e4b72056a753a8a5c6658816e",
+      "counts": {
+        "CAD": 9762
+      }
+    },
+    {
+      "name": "Dinamica O9 total.1.1.xlsx",
+      "key": "o9",
+      "sha": "814f1aebfb980b187d4970a760c23763aa67fb39",
+      "counts": {
+        "Demanda total": 278,
+        "Demanda realizada": 290
+      }
+    },
+    {
+      "name": "Halking.xlsx",
+      "key": "estoque",
+      "sha": "6a3b52af62beb9c80082529e149575762e6d5dfb",
+      "counts": {
+        "Export": 11382
+      }
+    },
+    {
+      "name": "Alocação WSNP.zip.xlsx",
+      "key": "malha",
+      "sha": "ba07ccceb342943a72931149f2958f2a417432cd",
+      "counts": {
+        "Alocação WSNP": 117866
+      }
+    },
+    {
+      "name": "Produção 07.12.xlsx",
+      "key": "producao",
+      "sha": "d07ef2a6b2260a9b2a9b114f4ec39334e44dd4b2",
+      "counts": {
+        "Planilha1": 4287
+      }
+    },
+    {
+      "name": "APOIO - Calendário.xlsx",
+      "key": "promocoes",
+      "sha": "2a738a722ef89b29103d74c9997f1de084638f9e",
+      "counts": {
+        "Cerveja": 373,
+        "NAB": 104,
+        "C&C": 40
+      }
+    },
+    {
+      "name": "2026.12.9_08.49 ExportReportMeshPlanning.csv",
+      "key": "weekly",
+      "sha": "e12720dd7f7fddb39b1916daa6b28815e8183088",
+      "counts": {
+        "CSV": 7097
+      }
+    },
+    {
+      "name": "FUI AS.xlsx",
+      "key": "fui",
+      "sha": "11f0ec09687726901f51ea023ca6002cf4543e08",
+      "counts": {
+        "Planilha1": 1410
+      }
+    },
+    {
+      "name": "Cubo Hl.xlsx",
+      "key": "cubo",
+      "sha": "adc7a5bd2952b6e18ad9677e918056ab47aed6b4",
+      "counts": {
+        "Export": 45214
+      }
+    },
+    {
+      "name": "Volume_Pendente_09-12-2026.csv",
+      "key": "buffer",
+      "sha": "1ce2622d02d64171f1886c4ff1629730bf78a9a7",
+      "counts": {
+        "CSV": 19226
+      }
+    }
+  ],
+  "error": null,
+  "importmsg": "Integrado: cad 9347 · o9_total 273 · o9_realizado 285 · estoque 11378 · malha 1368 · producao 2906 · promocoes 200 · demanda_semanal 0 | Demanda O9 mensal; semanas representam a referência da malha comercial e datas físicas de produção. Não é exigida demanda semanal residual. | Comerciais com malha: 11/13. Sem malha: 402 - COM CDD SAO PAU, 675 - COMCDD PRAIAGRD",
+  "normalized": {
+    "cad": 9347,
+    "o9_total": 273,
+    "o9_realizado": 285,
+    "estoque": 11378,
+    "malha": 1368,
+    "producao": 2906,
+    "promocoes": 200
+  },
+  "summary": {
+    "count": 411,
+    "pairs": 5343,
+    "known": 4510,
+    "d": 863971.1200000005,
+    "r": 156428.29999999987,
+    "p": 855644.1388940006,
+    "free": 203133.04253600008,
+    "stock": 2908605.8319021673,
+    "wsnp": 349672.04740000004,
+    "offer": 3258277.8793021697,
+    "demN": 272,
+    "realN": 281,
+    "pendN": 411,
+    "freeN": 265,
+    "hist": {
+      "4": 153296.63854000004,
+      "5": 145414.12501999995
+    },
+    "histN": {
+      "4": 154,
+      "5": 154
+    },
+    "status": [
+      [
+        "Sem oferta nos comerciais validados · cobertura parcial",
+        229
+      ],
+      [
+        "Oferta parcialmente validada",
+        181
+      ],
+      [
+        "Oferta não validada",
+        1
+      ]
+    ],
+    "conflicts": 0
+  },
+  "decisions": {
+    "Não subir pedido": 3849,
+    "Subir somente após alinhamento": 628,
+    "Validar antes de subir": 866
+  },
+  "hist": {
+    "client": 6931506.782940216,
+    "rede": 6931506.782940173
+  },
+  "sonda": {
+    "eg": "591475",
+    "name": "Sonda Supermercado",
+    "rede": "SONDA",
+    "short": "",
+    "gn": "Sabrina",
+    "gnShort": "Sabrina",
+    "gnSource": "FUI da rede",
+    "com": "635",
+    "comSource": "Buffer CDD + FUI da rede",
+    "unlinked": false,
+    "manual": false,
+    "status": "Vínculo automático por evidência"
+  },
+  "diag": {
+    "fui": {
+      "rows": 1409,
+      "conflicts": 0,
+      "header": 1,
+      "columns": {
+        "short": "EG sem Digito",
+        "name": "Nome Fantasia",
+        "com": "Cód. Operação",
+        "comName": "CDD",
+        "rede": "Nome_Rede_Acomp",
+        "bandeira": "Bandeira Rede",
+        "status": "Status EG",
+        "central": "Central de Entrega",
+        "region": "Região",
+        "gn": "Nome_Completo_GN",
+        "gnShort": "Nome_GN",
+        "eg": "Cod Loja"
+      }
+    },
+    "cubo": {
+      "valid": 45210,
+      "invalid": 0,
+      "invalidHL": 0,
+      "duplicates": 0,
+      "totalizers": 1,
+      "totalizerHL": 7993724.141982395,
+      "invalidExamples": [],
+      "metadataRows": 1,
+      "detailRows": 45210,
+      "detailHL": 6931506.782940274,
+      "recoveredS4": 61,
+      "recoveredHL": 5058.027520000002,
+      "unmappedS4": [],
+      "detailVsTotalHL": -1062217.359042121,
+      "linkedHL": 6931506.782940274,
+      "politicaDuplicados": "Preservar registros da fonte",
+      "source": "Cubo Hl.xlsx",
+      "sheet": "Export",
+      "header": 1,
+      "columns": {
+        "eg": "cod_eg_do_cliente",
+        "sku": "cod_eg",
+        "date": "data",
+        "hl": "qtd_hl",
+        "name": "nome_fantasia_cliente",
+        "product": "desc_produto_completa",
+        "s4": "cod_s4",
+        "order": "pedido_erp_cliente",
+        "rede": "cod_rede_pdv"
+      }
+    },
+    "buffer": {
+      "valid": 19223,
+      "invalid": 1,
+      "invalidHL": 0,
+      "duplicates": 42,
+      "totalizers": 1,
+      "totalizerHL": 863934.445954,
+      "invalidExamples": [
+        {
+          "linha": 18888,
+          "eg": "910120",
+          "skuOriginal": "0",
+          "hl": 0,
+          "motivo": "chave"
+        }
+      ],
+      "metadataRows": 0,
+      "detailRows": 0,
+      "detailHL": 0,
+      "recoveredS4": 0,
+      "recoveredHL": 0,
+      "unmappedS4": [],
+      "detailVsTotalHL": null,
+      "linkedHL": 863934.4459539835,
+      "politicaDuplicados": "Manter todas as linhas no pendente",
+      "source": "Volume_Pendente_09-12-2026.csv",
+      "sheet": "CSV",
+      "header": 1,
+      "columns": {
+        "eg": "CÓD LOJA",
+        "sku": "COD_PROD",
+        "hl": "VOL HL",
+        "name": "LOJA",
+        "product": "NOME_PROD",
+        "rede": "REDE_ACOMP",
+        "redeCode": "CÓD REDE",
+        "capture": "DATA CAPTURA",
+        "expiry": "DATA VALIDADE",
+        "kam": "NOME_KAM",
+        "order": "Nº PEDIDO",
+        "origin": "ORIGEM",
+        "validity": "VALIDADE OK",
+        "pendingStatus": "PENDENTE / ERRO"
+      }
+    }
+  },
+  "byCom": [
+    [
+      "109",
+      "109 - COM CD AGUDOS",
+      411,
+      410,
+      1,
+      317738.80590141646,
+      15629.884299999994,
+      333368.6902014163,
+      34244.32151999994,
+      26718.01402666663
+    ],
+    [
+      "128",
+      "128 - COM CD ARARAQ",
+      411,
+      410,
+      1,
+      89796.21918719845,
+      661.8704000000002,
+      90458.08958719845,
+      0,
+      104.10399999999974
+    ],
+    [
+      "172",
+      "172 - COM CD R. PRETO",
+      411,
+      410,
+      1,
+      367041.17635213025,
+      26846.141400000004,
+      393887.3177521301,
+      9495.596799999992,
+      11164.423766666654
+    ],
+    [
+      "244",
+      "244 - COM CD MOOCA",
+      411,
+      410,
+      1,
+      386721.6543603941,
+      101101.72869999999,
+      487823.38306039385,
+      48040.119899999976,
+      57708.141699999986
+    ],
+    [
+      "402",
+      "402 - COM CDD SAO PAU",
+      411,
+      0,
+      411,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "476",
+      "476 - COM CDI LOUVEIR",
+      411,
+      410,
+      1,
+      411701.46029520663,
+      89507.11229999998,
+      501208.57259520655,
+      32640.452450000004,
+      24597.64923666668
+    ],
+    [
+      "562",
+      "562 - COMCDD P PRUDEN",
+      411,
+      410,
+      1,
+      34280.4050020679,
+      163.2656,
+      34443.6706020679,
+      null,
+      null
+    ],
+    [
+      "635",
+      "635 - COM CD DIADEMA",
+      411,
+      410,
+      1,
+      386993.3967596798,
+      82103.32529999998,
+      469096.7220596801,
+      20746.200469999996,
+      20087.44258999999
+    ],
+    [
+      "666",
+      "666 - COM CD CAMPINAS",
+      411,
+      410,
+      1,
+      366417.3392034634,
+      18282.717199999996,
+      384700.0564034633,
+      3085.4699999999975,
+      1872.4942999999985
+    ],
+    [
+      "675",
+      "675 - COMCDD PRAIAGRD",
+      411,
+      0,
+      411,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "818",
+      "818 - COMCDDARACATUBA",
+      411,
+      410,
+      1,
+      54040.374602067895,
+      366.59909999999996,
+      54406.9737020679,
+      null,
+      null
+    ],
+    [
+      "917",
+      "917 - COM CDD GUARULH",
+      411,
+      410,
+      1,
+      368927.24461807596,
+      14909.593600000002,
+      383836.83821807604,
+      4742.4614,
+      2925.1674
+    ],
+    [
+      "945",
+      "945 - CRBSCOMCDMMIRIM",
+      411,
+      410,
+      1,
+      124947.7556204694,
+      99.80950000000003,
+      125047.56512046943,
+      302.01599999999996,
+      236.688
+    ]
+  ],
+  "errors": []
+}
